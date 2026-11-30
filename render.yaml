@@ -1,0 +1,18 @@
+# Render Blueprint specification for VoiceRx
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: voicerx
+    env: python
+    region: singapore # Closest low-latency region for Indian users
+    plan: free
+    buildCommand: "pip install --upgrade pip && pip install uv && uv sync"
+    startCommand: "uv run python -m uvicorn doctor_dictation.main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: ENVIRONMENT
+        value: production
+      - key: LOG_LEVEL
+        value: info

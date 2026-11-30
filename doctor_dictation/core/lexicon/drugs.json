@@ -1,0 +1,8539 @@
+{
+  "entries": [
+    {
+      "aliases": [
+        "acarbose",
+        "acarbos"
+      ],
+      "brands": [
+        "Glucobay"
+      ],
+      "canonical": "Acarbose",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "aceclofenac",
+        "aceclophenac"
+      ],
+      "brands": [
+        "Zerodol"
+      ],
+      "canonical": "Aceclofenac",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "acenocoumarol",
+        "acenocoumarin"
+      ],
+      "brands": [
+        "Acitrom"
+      ],
+      "canonical": "Acenocoumarol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "acetylcysteine",
+        "acetylcystein",
+        "n acetylcysteine"
+      ],
+      "brands": [
+        "Mucomix",
+        "Mucoblo"
+      ],
+      "canonical": "Acetylcysteine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Mucoblo": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "600 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "acyclovir",
+        "aciclovir"
+      ],
+      "brands": [
+        "Acivir",
+        "Zovirax",
+        "Axovir",
+        "Herpikind"
+      ],
+      "canonical": "Acyclovir",
+      "forms": [
+        "Tab.",
+        "Cream"
+      ],
+      "lineage": {
+        "Axovir": {
+          "src": "cdci-2026-08-31"
+        },
+        "Herpikind": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "200 mg",
+        "400 mg",
+        "800 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "adalimumab"
+      ],
+      "brands": [
+        "Humira"
+      ],
+      "canonical": "Adalimumab",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "albendazole",
+        "albendazol",
+        "albenda"
+      ],
+      "brands": [
+        "Zentel"
+      ],
+      "canonical": "Albendazole",
+      "forms": [
+        "Tab.",
+        "Susp."
+      ],
+      "strengths": [
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "alendronate",
+        "alendronat",
+        "alendronic acid"
+      ],
+      "brands": [
+        "Fosamax"
+      ],
+      "canonical": "Alendronate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "70 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "alfacalcidol",
+        "alpha d3"
+      ],
+      "brands": [
+        "Alpha D3"
+      ],
+      "canonical": "Alfacalcidol",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "0.25 mcg",
+        "1 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "alfuzosin",
+        "alfuzosin hydrochloride"
+      ],
+      "brands": [
+        "Alfu"
+      ],
+      "canonical": "Alfuzosin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "allopurinol",
+        "allopurinal"
+      ],
+      "brands": [
+        "Zyloric",
+        "Zanupirol"
+      ],
+      "canonical": "Allopurinol",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Zanupirol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "alprazolam",
+        "alprax"
+      ],
+      "brands": [
+        "Alprax",
+        "Xanax"
+      ],
+      "canonical": "Alprazolam",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.25 mg",
+        "0.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amantadine",
+        "amantadin"
+      ],
+      "brands": [
+        "Amantrel"
+      ],
+      "canonical": "Amantadine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ambroxol",
+        "ambroxol hydrochloride"
+      ],
+      "brands": [
+        "Mucolite"
+      ],
+      "canonical": "Ambroxol",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "30 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amikacin",
+        "amikacin sulphate",
+        "amikasin"
+      ],
+      "brands": [
+        "Mikacin"
+      ],
+      "canonical": "Amikacin",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amiodarone",
+        "amiodaron"
+      ],
+      "brands": [
+        "Cordarone",
+        "Duron"
+      ],
+      "canonical": "Amiodarone",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Duron": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amisulpride",
+        "amisulprid"
+      ],
+      "brands": [
+        "Solian"
+      ],
+      "canonical": "Amisulpride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amitriptyline",
+        "amitriptylin",
+        "amitriptaline"
+      ],
+      "brands": [
+        "Tryptomer",
+        "Amypres",
+        "Eliwel"
+      ],
+      "canonical": "Amitriptyline",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Amypres": {
+          "src": "cdci-2026-08-31"
+        },
+        "Eliwel": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amlodipine",
+        "amlodipin",
+        "amlo"
+      ],
+      "brands": [
+        "Amlong",
+        "Amlip",
+        "Amprez"
+      ],
+      "canonical": "Amlodipine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Amprez": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amorolfine",
+        "amorolfin",
+        "amorolfine hydrochloride"
+      ],
+      "brands": [
+        "Loceryl"
+      ],
+      "canonical": "Amorolfine",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "amoxicillin",
+        "amoxi",
+        "amoxycillin",
+        "amoxilin"
+      ],
+      "brands": [
+        "Moxikind",
+        "Novamox",
+        "Wymox"
+      ],
+      "canonical": "Amoxicillin",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "lineage": {
+        "Wymox": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "125 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "anastrozole",
+        "anastrozol"
+      ],
+      "brands": [
+        "Arimidex"
+      ],
+      "canonical": "Anastrozole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "apixaban",
+        "apixiban"
+      ],
+      "brands": [
+        "Eliquis"
+      ],
+      "canonical": "Apixaban",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "aprepitant",
+        "aprepetant"
+      ],
+      "brands": [
+        "Emend"
+      ],
+      "canonical": "Aprepitant",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "80 mg",
+        "125 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "aripiprazole",
+        "aripiprazol"
+      ],
+      "brands": [
+        "Arip",
+        "Abilify"
+      ],
+      "canonical": "Aripiprazole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "15 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "artemether + lumefantrine",
+        "artemether+lumefantrine",
+        "artemether lumefantrine",
+        "artemether + lumefantrin",
+        "alm",
+        "artemether lumefantrin"
+      ],
+      "brands": [
+        "Coartem",
+        "Abha LM",
+        "Lumerax"
+      ],
+      "canonical": "Artemether + Lumefantrine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Abha LM": {
+          "src": "cdci-2026-08-31"
+        },
+        "Lumerax": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg/120 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "aspirin",
+        "asprin",
+        "disprin"
+      ],
+      "brands": [
+        "Disprin",
+        "Ecosprin",
+        "Aspin"
+      ],
+      "canonical": "Aspirin",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Aspin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "75 mg",
+        "150 mg",
+        "325 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "atenolol",
+        "atenol"
+      ],
+      "brands": [
+        "Tenormin",
+        "Aten"
+      ],
+      "canonical": "Atenolol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "atomoxetine",
+        "atomoxetin"
+      ],
+      "brands": [],
+      "canonical": "Atomoxetine",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "10 mg",
+        "18 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "atorvastatin",
+        "atorvastatine",
+        "atorva"
+      ],
+      "brands": [
+        "Storvas",
+        "Atorva",
+        "Aztor",
+        "Tonact"
+      ],
+      "canonical": "Atorvastatin",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Aztor": {
+          "src": "cdci-2026-08-31"
+        },
+        "Tonact": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "azathioprine",
+        "azathioprin"
+      ],
+      "brands": [
+        "Imuran",
+        "Azoran"
+      ],
+      "canonical": "Azathioprine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "azilsartan",
+        "azilsarten",
+        "azilsartan medoxomil"
+      ],
+      "brands": [
+        "Edarbi"
+      ],
+      "canonical": "Azilsartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "azithromycin",
+        "azithro",
+        "azithromicin",
+        "azi thro"
+      ],
+      "brands": [
+        "Azithral",
+        "Zithromax",
+        "Aziwok"
+      ],
+      "canonical": "Azithromycin",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Aziwok": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "200 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "b-complex",
+        "b complex",
+        "bcomplex"
+      ],
+      "brands": [
+        "Becosules"
+      ],
+      "canonical": "B-Complex",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "baclofen",
+        "beclofen"
+      ],
+      "brands": [
+        "Lioresal",
+        "Bacfen",
+        "Baclof",
+        "Liofen"
+      ],
+      "canonical": "Baclofen",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Bacfen": {
+          "src": "cdci-2026-08-31"
+        },
+        "Baclof": {
+          "src": "cdci-2026-08-31"
+        },
+        "Liofen": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "benztropine",
+        "benztropin"
+      ],
+      "brands": [],
+      "canonical": "Benztropine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "betahistine",
+        "betahistin"
+      ],
+      "brands": [
+        "Vertin"
+      ],
+      "canonical": "Betahistine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "8 mg",
+        "16 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "betamethasone",
+        "betamethason",
+        "betamethasone valerate",
+        "betnovate"
+      ],
+      "brands": [
+        "Betnovate",
+        "Betnelan",
+        "Betnesol"
+      ],
+      "canonical": "Betamethasone",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "lineage": {
+        "Betnelan": {
+          "src": "cdci-2026-08-31"
+        },
+        "Betnesol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "0.1%"
+      ]
+    },
+    {
+      "aliases": [
+        "bimatoprost",
+        "bimatoprost eye drops"
+      ],
+      "brands": [
+        "Lumigan"
+      ],
+      "canonical": "Bimatoprost",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "biotin",
+        "vitamin b7"
+      ],
+      "brands": [],
+      "canonical": "Biotin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "bisacodyl",
+        "biscodyl"
+      ],
+      "brands": [
+        "Dulcolax",
+        "Dulax",
+        "Dulcoflex",
+        "Gerbisa"
+      ],
+      "canonical": "Bisacodyl",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Dulax": {
+          "src": "cdci-2026-08-31"
+        },
+        "Dulcoflex": {
+          "src": "cdci-2026-08-31"
+        },
+        "Gerbisa": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "bismuth subsalicylate",
+        "bismuthsubsalicylate",
+        "bismuth subsalicylat",
+        "bismuth"
+      ],
+      "brands": [],
+      "canonical": "Bismuth Subsalicylate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "bisoprolol",
+        "bisoprol",
+        "bisoprolol fumarate"
+      ],
+      "brands": [
+        "Concor"
+      ],
+      "canonical": "Bisoprolol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "brimonidine",
+        "brimonidin",
+        "brimonidine tartrate"
+      ],
+      "brands": [
+        "Alphagan"
+      ],
+      "canonical": "Brimonidine",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "bromhexine",
+        "bromhexin"
+      ],
+      "brands": [
+        "Bisolvon"
+      ],
+      "canonical": "Bromhexine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "budesonide",
+        "budesonid"
+      ],
+      "brands": [
+        "Budecort",
+        "Budez CR"
+      ],
+      "canonical": "Budesonide",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Budez CR": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "0.5 mg/2ml",
+        "1 mg/2ml"
+      ]
+    },
+    {
+      "aliases": [
+        "buprenorphine",
+        "buprenorphin"
+      ],
+      "brands": [],
+      "canonical": "Buprenorphine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "bupropion",
+        "bupropione"
+      ],
+      "brands": [
+        "Bupron",
+        "Wellbutrin"
+      ],
+      "canonical": "Bupropion",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "150 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "calcipotriol",
+        "calcipotriene"
+      ],
+      "brands": [
+        "Daivonex"
+      ],
+      "canonical": "Calcipotriol",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "calcitriol",
+        "1 25 dihydroxy vitamin d3"
+      ],
+      "brands": [
+        "Rocaltrol"
+      ],
+      "canonical": "Calcitriol",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "0.25 mcg",
+        "0.5 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "calcium",
+        "calcium carbonate"
+      ],
+      "brands": [
+        "Calcitas",
+        "Bonycal",
+        "Oscal",
+        "Rocal"
+      ],
+      "canonical": "Calcium Carbonate",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Bonycal": {
+          "src": "cdci-2026-08-31"
+        },
+        "Oscal": {
+          "src": "cdci-2026-08-31"
+        },
+        "Rocal": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "calcium carbonate + cholecalciferol"
+      ],
+      "brands": [
+        "Shelcal"
+      ],
+      "canonical": "Calcium Carbonate + Cholecalciferol",
+      "forms": [],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "calcium citrate",
+        "calciumcitrate",
+        "calcium citrat"
+      ],
+      "brands": [
+        "Calcimax"
+      ],
+      "canonical": "Calcium Citrate",
+      "forms": [
+        "Tab."
+      ],
+      "generic_hidden": [
+        "Calcimax"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "canagliflozin",
+        "cana"
+      ],
+      "brands": [
+        "Invokana"
+      ],
+      "canonical": "Canagliflozin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "candesartan",
+        "candesarten",
+        "candesartan cilexetil"
+      ],
+      "brands": [
+        "Atacand"
+      ],
+      "canonical": "Candesartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg",
+        "16 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "captopril",
+        "captopryl"
+      ],
+      "brands": [
+        "Capoten"
+      ],
+      "canonical": "Captopril",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "carbamazepine",
+        "carbamazepin",
+        "carbamazapine"
+      ],
+      "brands": [
+        "Tegretol",
+        "Zeptol",
+        "Carmaz"
+      ],
+      "canonical": "Carbamazepine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Carmaz": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "carbimazole",
+        "carbimazol"
+      ],
+      "brands": [
+        "Neo-Mercazole",
+        "Anti-Thyrox",
+        "Thyrocab",
+        "Thyrodip"
+      ],
+      "canonical": "Carbimazole",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Anti-Thyrox": {
+          "src": "cdci-2026-08-31"
+        },
+        "Thyrocab": {
+          "src": "cdci-2026-08-31"
+        },
+        "Thyrodip": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "carbocisteine",
+        "carbocistein",
+        "carbocysteine"
+      ],
+      "brands": [],
+      "canonical": "Carbocisteine",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "carbonyl iron",
+        "carbonyliron",
+        "iron carbonyl"
+      ],
+      "brands": [],
+      "canonical": "Carbonyl Iron",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "carboxymethylcellulose",
+        "carboxymethylcellulos",
+        "cmc eyedrops"
+      ],
+      "brands": [
+        "Refresh Tears"
+      ],
+      "canonical": "Carboxymethylcellulose",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "carisoprodol"
+      ],
+      "brands": [
+        "Somacid"
+      ],
+      "canonical": "Carisoprodol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "350 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "carvedilol",
+        "carvidilol"
+      ],
+      "brands": [
+        "Carloc",
+        "Coreg"
+      ],
+      "canonical": "Carvedilol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "3.125 mg",
+        "6.25 mg",
+        "12.5 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cefadroxil",
+        "cefadroxyl"
+      ],
+      "brands": [
+        "Droxyl"
+      ],
+      "canonical": "Cefadroxil",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cefixime",
+        "cefixim"
+      ],
+      "brands": [
+        "Taxim-O",
+        "Zifi",
+        "Milixim",
+        "Ziprax"
+      ],
+      "canonical": "Cefixime",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Milixim": {
+          "src": "cdci-2026-08-31"
+        },
+        "Ziprax": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cefotaxime",
+        "cefotaxim",
+        "cefotaxime inj"
+      ],
+      "brands": [
+        "Taxim",
+        "Omnatax",
+        "Sifotaxim"
+      ],
+      "canonical": "Cefotaxime",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Sifotaxim": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg",
+        "1 g"
+      ]
+    },
+    {
+      "aliases": [
+        "cefpodoxime",
+        "cefpodoxim"
+      ],
+      "brands": [
+        "Monocef-O",
+        "Gudcef"
+      ],
+      "canonical": "Cefpodoxime",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ceftazidime",
+        "ceftazidim",
+        "ceftazidime inj"
+      ],
+      "brands": [
+        "Fortum"
+      ],
+      "canonical": "Ceftazidime",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "1 g"
+      ]
+    },
+    {
+      "aliases": [
+        "ceftriaxone",
+        "ceftriaxon",
+        "ceftriazone",
+        "cef triaxone",
+        "ceftri"
+      ],
+      "brands": [
+        "Monocef",
+        "Intacef",
+        "Oframax"
+      ],
+      "canonical": "Ceftriaxone",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "1 g"
+      ]
+    },
+    {
+      "aliases": [
+        "cefuroxime",
+        "cefuroxim",
+        "cefuroxime axetil"
+      ],
+      "brands": [
+        "Ceftum",
+        "Zinnat"
+      ],
+      "canonical": "Cefuroxime",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "celecoxib"
+      ],
+      "brands": [
+        "Cobix",
+        "Celebrex"
+      ],
+      "canonical": "Celecoxib",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cephalexin",
+        "cefalexin",
+        "cephalixin"
+      ],
+      "brands": [
+        "Sporidex"
+      ],
+      "canonical": "Cephalexin",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cetirizine",
+        "cetrizine",
+        "cetrizin",
+        "cetzine"
+      ],
+      "brands": [
+        "Cetzine",
+        "Alerid"
+      ],
+      "canonical": "Cetirizine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "10 mg",
+        "5 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "chloramphenicol",
+        "chloromycetin"
+      ],
+      "brands": [
+        "Chloromycetin"
+      ],
+      "canonical": "Chloramphenicol",
+      "forms": [
+        "Cap.",
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "chlorhexidine",
+        "chlorhexidin",
+        "chlorhexidine gluconate"
+      ],
+      "brands": [],
+      "canonical": "Chlorhexidine",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "chlorhexidine + cetrimide"
+      ],
+      "brands": [
+        "Savlon"
+      ],
+      "canonical": "Chlorhexidine + Cetrimide",
+      "forms": [],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "chloroquine",
+        "chloroquin",
+        "chloroquine phosphate"
+      ],
+      "brands": [
+        "Lariago"
+      ],
+      "canonical": "Chloroquine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "250 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "chlorpheniramine",
+        "chlorpheniramin",
+        "cpm",
+        "chlorphenamine"
+      ],
+      "brands": [
+        "Cadistin"
+      ],
+      "canonical": "Chlorpheniramine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "chlorpromazine",
+        "chlorpromazin"
+      ],
+      "brands": [
+        "Largactil"
+      ],
+      "canonical": "Chlorpromazine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "25 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "chlorzoxazone",
+        "chlorzoxazon"
+      ],
+      "brands": [],
+      "canonical": "Chlorzoxazone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "vitamin d",
+        "vit d",
+        "cholecalciferol",
+        "calcirol"
+      ],
+      "brands": [
+        "Calcirol",
+        "D-Rise",
+        "HealthVit D3",
+        "Kidrich-D3"
+      ],
+      "canonical": "Cholecalciferol",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "lineage": {
+        "HealthVit D3": {
+          "src": "cdci-2026-08-31"
+        },
+        "Kidrich-D3": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "60000 IU",
+        "1000 IU"
+      ]
+    },
+    {
+      "aliases": [
+        "ciclopirox",
+        "ciclopirox olamine"
+      ],
+      "brands": [],
+      "canonical": "Ciclopirox",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "cilnidipine",
+        "cilnidipin"
+      ],
+      "brands": [
+        "Cilacar"
+      ],
+      "canonical": "Cilnidipine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cimetidine",
+        "cimetidin"
+      ],
+      "brands": [
+        "Tagamet"
+      ],
+      "canonical": "Cimetidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "200 mg",
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cinnarizine",
+        "cinnarizin"
+      ],
+      "brands": [
+        "Stugeron"
+      ],
+      "canonical": "Cinnarizine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ciprofloxacin",
+        "cipro",
+        "ciproflox"
+      ],
+      "brands": [
+        "Ciplox",
+        "Cifran"
+      ],
+      "canonical": "Ciprofloxacin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "citalopram",
+        "citolopram"
+      ],
+      "brands": [],
+      "canonical": "Citalopram",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clarithromycin",
+        "clarithro",
+        "clarithromicin"
+      ],
+      "brands": [
+        "Crixan",
+        "Klacid",
+        "Clarigard"
+      ],
+      "canonical": "Clarithromycin",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Clarigard": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clindamycin",
+        "clindamycine",
+        "clinda"
+      ],
+      "brands": [
+        "Dalacin",
+        "Camyda"
+      ],
+      "canonical": "Clindamycin",
+      "forms": [
+        "Cap.",
+        "Inj."
+      ],
+      "lineage": {
+        "Camyda": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "150 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clobazam",
+        "clobazem"
+      ],
+      "brands": [
+        "Frisium"
+      ],
+      "canonical": "Clobazam",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clobetasol",
+        "clobetasol propionate"
+      ],
+      "brands": [
+        "Tenovate"
+      ],
+      "canonical": "Clobetasol",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "strengths": [
+        "0.05%"
+      ]
+    },
+    {
+      "aliases": [
+        "clomipramine",
+        "clomipramin"
+      ],
+      "brands": [
+        "Anafranil"
+      ],
+      "canonical": "Clomipramine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clonazepam",
+        "clonazipam"
+      ],
+      "brands": [
+        "Rivotril",
+        "Clonotril"
+      ],
+      "canonical": "Clonazepam",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.25 mg",
+        "0.5 mg",
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clonidine",
+        "clonidin"
+      ],
+      "brands": [
+        "Arkamin"
+      ],
+      "canonical": "Clonidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.1 mg",
+        "0.2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clopidogrel",
+        "clopidogril"
+      ],
+      "brands": [
+        "Plavix",
+        "Clopilet"
+      ],
+      "canonical": "Clopidogrel",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "75 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cloxacillin",
+        "cloxacilin",
+        "cloxa"
+      ],
+      "brands": [
+        "Novaclox",
+        "Orbenin"
+      ],
+      "canonical": "Cloxacillin",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "clozapine",
+        "clozapin"
+      ],
+      "brands": [
+        "Sizopin",
+        "Clozaril",
+        "Zaporil"
+      ],
+      "canonical": "Clozapine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Zaporil": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "amoxiclav",
+        "augmentin",
+        "augmentan",
+        "co-amoxiclav",
+        "amox clav"
+      ],
+      "brands": [
+        "Augmentin",
+        "Moxikind-CV",
+        "Clavam"
+      ],
+      "canonical": "Co-Amoxiclav",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "375 mg",
+        "625 mg",
+        "1 g",
+        "228 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "co-trimoxazole",
+        "co trimoxazole",
+        "cotrimoxazole",
+        "co-trimoxazol",
+        "trimethoprim sulfamethoxazole",
+        "septran"
+      ],
+      "brands": [
+        "Septran",
+        "Bactrim",
+        "Alcorim F"
+      ],
+      "canonical": "Co-Trimoxazole",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Alcorim F": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "480 mg",
+        "960 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "coal tar",
+        "coaltar"
+      ],
+      "brands": [],
+      "canonical": "Coal Tar",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "codeine",
+        "codein",
+        "codeine phosphate"
+      ],
+      "brands": [],
+      "canonical": "Codeine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "coenzyme q10",
+        "coenzymeq10",
+        "coq10"
+      ],
+      "brands": [],
+      "canonical": "Coenzyme Q10",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "colchicine",
+        "colchicin"
+      ],
+      "brands": [],
+      "canonical": "Colchicine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "crotamiton",
+        "crotamiton cream"
+      ],
+      "brands": [
+        "Eurax"
+      ],
+      "canonical": "Crotamiton",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "cyanocobalamin",
+        "vitamin b12",
+        "vit b12"
+      ],
+      "brands": [],
+      "canonical": "Cyanocobalamin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "500 mcg",
+        "1000 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "cyclosporine",
+        "cyclosporin",
+        "ciclosporin"
+      ],
+      "brands": [
+        "Panimun",
+        "Neoral"
+      ],
+      "canonical": "Cyclosporine",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "cyproheptadine",
+        "cyproheptadin"
+      ],
+      "brands": [
+        "Periactin",
+        "Ciplactin"
+      ],
+      "canonical": "Cyproheptadine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dabigatran",
+        "dabigatran etexilate"
+      ],
+      "brands": [
+        "Pradaxa"
+      ],
+      "canonical": "Dabigatran",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "110 mg",
+        "150 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dapagliflozin",
+        "dapa"
+      ],
+      "brands": [
+        "Forxiga"
+      ],
+      "canonical": "Dapagliflozin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dapoxetine",
+        "dapoxetin"
+      ],
+      "brands": [
+        "Duralast"
+      ],
+      "canonical": "Dapoxetine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "30 mg",
+        "60 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dapsone",
+        "dapson",
+        "diaminodiphenyl sulfone"
+      ],
+      "brands": [],
+      "canonical": "Dapsone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "deflazacort",
+        "deflazacot",
+        "defla zacort"
+      ],
+      "brands": [],
+      "canonical": "Deflazacort",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "6 mg",
+        "12 mg",
+        "24 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "denosumab"
+      ],
+      "brands": [
+        "Prolia"
+      ],
+      "canonical": "Denosumab",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "desloratadine",
+        "desloratadin",
+        "desloratidine"
+      ],
+      "brands": [
+        "Deslor"
+      ],
+      "canonical": "Desloratadine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "desmopressin",
+        "desmopresin",
+        "ddavp"
+      ],
+      "brands": [
+        "Minirin"
+      ],
+      "canonical": "Desmopressin",
+      "forms": [
+        "Tab.",
+        "Drops"
+      ],
+      "strengths": [
+        "0.1 mg",
+        "0.2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "desvenlafaxine",
+        "desvenlafaxin"
+      ],
+      "brands": [
+        "Pristiq"
+      ],
+      "canonical": "Desvenlafaxine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dexamethasone",
+        "dexamethason",
+        "dexa"
+      ],
+      "brands": [
+        "Decadron",
+        "Biodexone",
+        "Dexavac"
+      ],
+      "canonical": "Dexamethasone",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Biodexone": {
+          "src": "cdci-2026-08-31"
+        },
+        "Dexavac": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "0.5 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dexlansoprazole",
+        "dexlansoprazol"
+      ],
+      "brands": [
+        "Dexilant"
+      ],
+      "canonical": "Dexlansoprazole",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "30 mg",
+        "60 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dextromethorphan",
+        "dxm"
+      ],
+      "brands": [],
+      "canonical": "Dextromethorphan",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "diazepam",
+        "diazapam"
+      ],
+      "brands": [
+        "Valium",
+        "Calmpose",
+        "Anxol"
+      ],
+      "canonical": "Diazepam",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Anxol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "diclofenac",
+        "diclofenak",
+        "diclophenac"
+      ],
+      "brands": [
+        "Voveran",
+        "Dynapar",
+        "Actfit",
+        "Diclodol",
+        "Diclonett"
+      ],
+      "canonical": "Diclofenac",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Actfit": {
+          "src": "cdci-2026-08-31"
+        },
+        "Diclodol": {
+          "src": "cdci-2026-08-31"
+        },
+        "Diclonett": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "50 mg",
+        "75 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dicyclomine",
+        "dicyclomin",
+        "dicycloverine"
+      ],
+      "brands": [
+        "Bralspas"
+      ],
+      "canonical": "Dicyclomine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Bralspas": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "diethylcarbamazine",
+        "diethylcarbamazin",
+        "dec"
+      ],
+      "brands": [
+        "Hetrazan",
+        "Deecee"
+      ],
+      "canonical": "Diethylcarbamazine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Deecee": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "digoxin",
+        "digoxine"
+      ],
+      "brands": [
+        "Lanoxin",
+        "Canrythm"
+      ],
+      "canonical": "Digoxin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Canrythm": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "0.25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "diltiazem",
+        "diltiazam"
+      ],
+      "brands": [
+        "Dilzem",
+        "Dilgard"
+      ],
+      "canonical": "Diltiazem",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Dilgard": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "30 mg",
+        "60 mg",
+        "90 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dimenhydrinate",
+        "dimenhydrinat"
+      ],
+      "brands": [
+        "Dramamine"
+      ],
+      "canonical": "Dimenhydrinate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "diphenhydramine",
+        "diphenhydramin"
+      ],
+      "brands": [
+        "Benadryl"
+      ],
+      "canonical": "Diphenhydramine",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "dipyridamole",
+        "dipyridamol"
+      ],
+      "brands": [
+        "Persantine"
+      ],
+      "canonical": "Dipyridamole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "divalproex sodium",
+        "divalproexsodium",
+        "divalproex"
+      ],
+      "brands": [
+        "Valprol"
+      ],
+      "canonical": "Divalproex Sodium",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "domperidone",
+        "domperidon"
+      ],
+      "brands": [
+        "Domstal",
+        "Motilium"
+      ],
+      "canonical": "Domperidone",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "donepezil",
+        "donepezil hydrochloride"
+      ],
+      "brands": [
+        "Donep",
+        "Aricept",
+        "Alzil",
+        "Cognidep"
+      ],
+      "canonical": "Donepezil",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Alzil": {
+          "src": "cdci-2026-08-31"
+        },
+        "Cognidep": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dorzolamide",
+        "dorzolamid",
+        "dorzolamide eye drops"
+      ],
+      "brands": [
+        "Trusopt"
+      ],
+      "canonical": "Dorzolamide",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "doxepin",
+        "doxipin"
+      ],
+      "brands": [],
+      "canonical": "Doxepin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "doxofylline",
+        "doxofyllin",
+        "doxofylin"
+      ],
+      "brands": [
+        "Doxolin"
+      ],
+      "canonical": "Doxofylline",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "doxycycline",
+        "doxicillin",
+        "doxy"
+      ],
+      "brands": [
+        "Doxy-1"
+      ],
+      "canonical": "Doxycycline",
+      "forms": [
+        "Cap.",
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "doxylamine",
+        "doxylamin"
+      ],
+      "brands": [],
+      "canonical": "Doxylamine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "doxylamine + pyridoxine"
+      ],
+      "brands": [
+        "Doxinate"
+      ],
+      "canonical": "Doxylamine + Pyridoxine",
+      "forms": [],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "drotaverine",
+        "drotaverin"
+      ],
+      "brands": [
+        "Drotin"
+      ],
+      "canonical": "Drotaverine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dulaglutide",
+        "dulaglutid",
+        "dula"
+      ],
+      "brands": [
+        "Trulicity"
+      ],
+      "canonical": "Dulaglutide",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "duloxetine",
+        "duloxetin"
+      ],
+      "brands": [
+        "Duzela",
+        "Cymbalta"
+      ],
+      "canonical": "Duloxetine",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "20 mg",
+        "30 mg",
+        "60 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dutasteride",
+        "dutasterid"
+      ],
+      "brands": [
+        "Dutas"
+      ],
+      "canonical": "Dutasteride",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "0.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "dydrogesterone",
+        "dydrogesteron"
+      ],
+      "brands": [
+        "Duphaston"
+      ],
+      "canonical": "Dydrogesterone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "empagliflozin",
+        "empa"
+      ],
+      "brands": [
+        "Jardiance"
+      ],
+      "canonical": "Empagliflozin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "enalapril",
+        "enalapryl",
+        "enalapril maleate"
+      ],
+      "brands": [
+        "Envas",
+        "Hytrol"
+      ],
+      "canonical": "Enalapril",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Hytrol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "enoxaparin",
+        "enoxaparin sodium"
+      ],
+      "brands": [
+        "Clexane",
+        "Angionox"
+      ],
+      "canonical": "Enoxaparin",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Angionox": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg",
+        "40 mg",
+        "60 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ephedrine",
+        "ephedrin"
+      ],
+      "brands": [],
+      "canonical": "Ephedrine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "epinephrine",
+        "epinephrin",
+        "adrenaline"
+      ],
+      "brands": [],
+      "canonical": "Epinephrine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "1 mg/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "eplerenone",
+        "eplerenon"
+      ],
+      "brands": [
+        "Inspra"
+      ],
+      "canonical": "Eplerenone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "erythromycin",
+        "erythromicin",
+        "erythro"
+      ],
+      "brands": [
+        "Erythrocin"
+      ],
+      "canonical": "Erythromycin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "escitalopram",
+        "es citalopram"
+      ],
+      "brands": [
+        "Nexito",
+        "Cipralex",
+        "Rexipra"
+      ],
+      "canonical": "Escitalopram",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Rexipra": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "esomeprazole"
+      ],
+      "brands": [
+        "Nexpro",
+        "Esomac"
+      ],
+      "canonical": "Esomeprazole",
+      "forms": [
+        "Tab.",
+        "Cap."
+      ],
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "estradiol",
+        "oestradiol",
+        "estradiol valerate"
+      ],
+      "brands": [
+        "Progynova"
+      ],
+      "canonical": "Estradiol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "etamsylate",
+        "etamsylat",
+        "ethamsylate"
+      ],
+      "brands": [
+        "Ethamsyl"
+      ],
+      "canonical": "Etamsylate",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "etanercept"
+      ],
+      "brands": [
+        "Enbrel"
+      ],
+      "canonical": "Etanercept",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "ethambutol",
+        "ethambutol hydrochloride",
+        "emb"
+      ],
+      "brands": [
+        "Combutol",
+        "Myambutol"
+      ],
+      "canonical": "Ethambutol",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Myambutol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "400 mg",
+        "800 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "etoricoxib"
+      ],
+      "brands": [
+        "Nucoxia"
+      ],
+      "canonical": "Etoricoxib",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "60 mg",
+        "90 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ezetimibe",
+        "ezetimib"
+      ],
+      "brands": [
+        "Zetia"
+      ],
+      "canonical": "Ezetimibe",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "famotidine",
+        "famotidin"
+      ],
+      "brands": [
+        "Famocid",
+        "Pepcid"
+      ],
+      "canonical": "Famotidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "febuxostat"
+      ],
+      "brands": [
+        "Febustat",
+        "Zurig"
+      ],
+      "canonical": "Febuxostat",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "felodipine",
+        "felodipin"
+      ],
+      "brands": [
+        "Felogard"
+      ],
+      "canonical": "Felodipine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fenofibrate",
+        "fenofibrat"
+      ],
+      "brands": [
+        "Lipicard"
+      ],
+      "canonical": "Fenofibrate",
+      "forms": [
+        "Tab.",
+        "Cap."
+      ],
+      "strengths": [
+        "145 mg",
+        "160 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fentanyl",
+        "fentanyl citrate"
+      ],
+      "brands": [],
+      "canonical": "Fentanyl",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "ferric carboxymaltose",
+        "ferriccarboxymaltose",
+        "ferric carboxymaltos",
+        "fcm"
+      ],
+      "brands": [
+        "Ferinject"
+      ],
+      "canonical": "Ferric Carboxymaltose",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "500 mg",
+        "1000 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ferrous",
+        "iron",
+        "feronia",
+        "ferrous ascorbate"
+      ],
+      "brands": [
+        "Feronia-XT",
+        "Orofer"
+      ],
+      "canonical": "Ferrous Ascorbate",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "generic_hidden": [
+        "Feronia-XT"
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ferrous fumarate",
+        "ferrousfumarate",
+        "ferrous fumarat",
+        "iron fumarate"
+      ],
+      "brands": [
+        "Autrin"
+      ],
+      "canonical": "Ferrous Fumarate",
+      "forms": [
+        "Tab."
+      ],
+      "generic_hidden": [
+        "Autrin"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "ferrous sulfate",
+        "ferroussulfate",
+        "ferrous sulfat",
+        "ferrous sulphate",
+        "iron sulfate"
+      ],
+      "brands": [
+        "Fefol"
+      ],
+      "canonical": "Ferrous Sulfate",
+      "forms": [
+        "Tab."
+      ],
+      "generic_hidden": [
+        "Fefol"
+      ],
+      "strengths": [
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fexofenadine",
+        "fexofenadin",
+        "fexo"
+      ],
+      "brands": [
+        "Allegra"
+      ],
+      "canonical": "Fexofenadine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "120 mg",
+        "180 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "finasteride",
+        "finasterid"
+      ],
+      "brands": [
+        "Fincar",
+        "Proscar"
+      ],
+      "canonical": "Finasteride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fluconazole",
+        "fluconazol"
+      ],
+      "brands": [
+        "Forcan",
+        "Zocon"
+      ],
+      "canonical": "Fluconazole",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "strengths": [
+        "150 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fludrocortisone",
+        "fludrocortison"
+      ],
+      "brands": [],
+      "canonical": "Fludrocortisone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.1 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "flunarizine",
+        "flunarizin"
+      ],
+      "brands": [
+        "Cinzin",
+        "Dulonor",
+        "Migazin"
+      ],
+      "canonical": "Flunarizine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Cinzin": {
+          "src": "cdci-2026-08-31"
+        },
+        "Dulonor": {
+          "src": "cdci-2026-08-31"
+        },
+        "Migazin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fluocinolone",
+        "fluocinolon",
+        "fluocinolone acetonide"
+      ],
+      "brands": [
+        "Flucort"
+      ],
+      "canonical": "Fluocinolone",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "fluorometholone",
+        "fluorometholon",
+        "fluorometholone eye drops"
+      ],
+      "brands": [
+        "FML"
+      ],
+      "canonical": "Fluorometholone",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "fluoxetine",
+        "fluoxetin"
+      ],
+      "brands": [
+        "Fludac",
+        "Prozac",
+        "Fludep",
+        "Prodep"
+      ],
+      "canonical": "Fluoxetine",
+      "forms": [
+        "Cap."
+      ],
+      "lineage": {
+        "Fludep": {
+          "src": "cdci-2026-08-31"
+        },
+        "Prodep": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fluphenazine",
+        "fluphenazin"
+      ],
+      "brands": [
+        "Prolixin",
+        "Anatensol"
+      ],
+      "canonical": "Fluphenazine",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Anatensol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "flupirtine",
+        "flupirtin"
+      ],
+      "brands": [],
+      "canonical": "Flupirtine",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fluvoxamine",
+        "fluvoxamin"
+      ],
+      "brands": [],
+      "canonical": "Fluvoxamine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "folic acid",
+        "folic",
+        "folvite"
+      ],
+      "brands": [
+        "Folvite",
+        "Zofol"
+      ],
+      "canonical": "Folic Acid",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Zofol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "formoterol",
+        "formoterol fumarate"
+      ],
+      "brands": [
+        "Foratec"
+      ],
+      "canonical": "Formoterol",
+      "forms": [
+        "Inhaler"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "framycetin",
+        "soframycin"
+      ],
+      "brands": [
+        "Soframycin"
+      ],
+      "canonical": "Framycetin",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "furosemide",
+        "furosemid",
+        "frusemide"
+      ],
+      "brands": [
+        "Lasix",
+        "Frusamide",
+        "Frusenex"
+      ],
+      "canonical": "Furosemide",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Frusamide": {
+          "src": "cdci-2026-08-31"
+        },
+        "Frusenex": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "fusidic acid",
+        "fusidicacid",
+        "fusidate"
+      ],
+      "brands": [
+        "Fucidin"
+      ],
+      "canonical": "Fusidic Acid",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "strengths": [
+        "2%"
+      ]
+    },
+    {
+      "aliases": [
+        "gabapentin",
+        "gabapentine"
+      ],
+      "brands": [
+        "Gabapin",
+        "Neurontin"
+      ],
+      "canonical": "Gabapentin",
+      "forms": [
+        "Cap.",
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "gentamicin",
+        "gentamycin",
+        "genta"
+      ],
+      "brands": [
+        "Genticyn",
+        "Biogaracin",
+        "Garacron"
+      ],
+      "canonical": "Gentamicin",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Biogaracin": {
+          "src": "cdci-2026-08-31"
+        },
+        "Garacron": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "40 mg/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "glibenclamide",
+        "glibenclamid",
+        "glyburide"
+      ],
+      "brands": [
+        "Daonil",
+        "Gliben"
+      ],
+      "canonical": "Glibenclamide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "gliclazide",
+        "gliclazid"
+      ],
+      "brands": [
+        "Diamicron"
+      ],
+      "canonical": "Gliclazide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "glimepiride",
+        "glimepirid",
+        "glimeperide"
+      ],
+      "brands": [
+        "Amaryl"
+      ],
+      "canonical": "Glimepiride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "glipizide",
+        "glipizid"
+      ],
+      "brands": [
+        "Glucotrol"
+      ],
+      "canonical": "Glipizide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "granisetron"
+      ],
+      "brands": [
+        "Graniset"
+      ],
+      "canonical": "Granisetron",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "griseofulvin",
+        "griseofulvine",
+        "griseo"
+      ],
+      "brands": [
+        "Fulvin",
+        "Dermonorm",
+        "Idifulvin"
+      ],
+      "canonical": "Griseofulvin",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Dermonorm": {
+          "src": "cdci-2026-08-31"
+        },
+        "Idifulvin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "125 mg",
+        "250 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "guaifenesin",
+        "guaiphenesin"
+      ],
+      "brands": [],
+      "canonical": "Guaifenesin",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "haloperidol",
+        "haloperidole"
+      ],
+      "brands": [
+        "Haldol",
+        "Serenace"
+      ],
+      "canonical": "Haloperidol",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "1.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hydralazine",
+        "hydralazin"
+      ],
+      "brands": [],
+      "canonical": "Hydralazine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hydrochlorothiazide",
+        "hydrochlorothiazid",
+        "hctz",
+        "hydrochlorthiazide"
+      ],
+      "brands": [
+        "Esidrex",
+        "Aquazide"
+      ],
+      "canonical": "Hydrochlorothiazide",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Aquazide": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "12.5 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hydrocortisone",
+        "hydrocortison",
+        "hydrocortisone acetate"
+      ],
+      "brands": [
+        "Cortef",
+        "Drucort"
+      ],
+      "canonical": "Hydrocortisone",
+      "forms": [
+        "Tab.",
+        "Cream",
+        "Inj."
+      ],
+      "lineage": {
+        "Drucort": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hydroxychloroquine",
+        "hydroxychloroquin",
+        "hcq"
+      ],
+      "brands": [
+        "HCQS",
+        "Plaquenil",
+        "Hqtor"
+      ],
+      "canonical": "Hydroxychloroquine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Hqtor": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "200 mg",
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hydroxyzine",
+        "hydroxyzin",
+        "atarax"
+      ],
+      "brands": [
+        "Atarax"
+      ],
+      "canonical": "Hydroxyzine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hyoscine butylbromide",
+        "hyoscinebutylbromide",
+        "hyoscine butylbromid",
+        "hyoscine",
+        "scopolamine butylbromide"
+      ],
+      "brands": [
+        "Buscopan"
+      ],
+      "canonical": "Hyoscine Butylbromide",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "hypromellose",
+        "hypromellos",
+        "hydroxypropyl methylcellulose"
+      ],
+      "brands": [
+        "Tears Naturale"
+      ],
+      "canonical": "Hypromellose",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "ibuprofen",
+        "ibuprufen",
+        "ibu profen"
+      ],
+      "brands": [
+        "Brufen",
+        "Emflam",
+        "Ibugesic"
+      ],
+      "canonical": "Ibuprofen",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Emflam": {
+          "src": "cdci-2026-08-31"
+        },
+        "Ibugesic": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "200 mg",
+        "400 mg",
+        "100 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "imipenem + cilastatin",
+        "imipenem+cilastatin",
+        "imipenem cilastatin",
+        "imipenam"
+      ],
+      "brands": [
+        "Tienam"
+      ],
+      "canonical": "Imipenem + Cilastatin",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "imipramine",
+        "imipramin"
+      ],
+      "brands": [
+        "Depsonil"
+      ],
+      "canonical": "Imipramine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "indapamide",
+        "indapamid"
+      ],
+      "brands": [
+        "Natrilix"
+      ],
+      "canonical": "Indapamide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1.5 mg",
+        "2.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "indomethacin",
+        "indometacin"
+      ],
+      "brands": [
+        "Indocap"
+      ],
+      "canonical": "Indomethacin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin aspart",
+        "insulinaspart",
+        "aspart"
+      ],
+      "brands": [
+        "Novorapid"
+      ],
+      "canonical": "Insulin Aspart",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin degludec",
+        "insulindegludec",
+        "degludec"
+      ],
+      "brands": [
+        "Tresiba"
+      ],
+      "canonical": "Insulin Degludec",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin glargine",
+        "insulinglargine",
+        "insulin glargin",
+        "glargine"
+      ],
+      "brands": [
+        "Lantus",
+        "Basalog"
+      ],
+      "canonical": "Insulin Glargine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin isophane",
+        "insulinisophane",
+        "insulin isophan",
+        "nph insulin",
+        "isophane insulin"
+      ],
+      "brands": [
+        "Insulatard"
+      ],
+      "canonical": "Insulin Isophane",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin lispro",
+        "insulinlispro",
+        "lispro"
+      ],
+      "brands": [
+        "Humalog"
+      ],
+      "canonical": "Insulin Lispro",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "insulin regular",
+        "insulinregular",
+        "soluble insulin",
+        "regular insulin",
+        "human insulin"
+      ],
+      "brands": [
+        "Actrapid"
+      ],
+      "canonical": "Insulin Regular",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "100 IU/ml"
+      ]
+    },
+    {
+      "aliases": [
+        "ipratropium",
+        "ipratropium bromide"
+      ],
+      "brands": [
+        "Ipravent"
+      ],
+      "canonical": "Ipratropium",
+      "forms": [
+        "Inhaler"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "irbesartan",
+        "irbesarten"
+      ],
+      "brands": [
+        "Aprovel"
+      ],
+      "canonical": "Irbesartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "150 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "iron sucrose",
+        "ironsucrose",
+        "iron sucros",
+        "iron sucrose injection"
+      ],
+      "brands": [
+        "Orofer-S",
+        "Biofer S",
+        "Ferizest"
+      ],
+      "canonical": "Iron Sucrose",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Biofer S": {
+          "src": "cdci-2026-08-31"
+        },
+        "Ferizest": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "isoniazid",
+        "inh",
+        "isoniazide",
+        "isonicotinic acid hydrazide"
+      ],
+      "brands": [
+        "Isokin",
+        "Isonex"
+      ],
+      "canonical": "Isoniazid",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Isonex": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "isosorbide dinitrate",
+        "isosorbidedinitrate",
+        "isosorbide dinitrat",
+        "isdn",
+        "sorbitrate"
+      ],
+      "brands": [
+        "Sorbitrate",
+        "Isordil"
+      ],
+      "canonical": "Isosorbide Dinitrate",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Isordil": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "isosorbide mononitrate",
+        "isosorbidemononitrate",
+        "isosorbide mononitrat",
+        "ismo"
+      ],
+      "brands": [
+        "Monotrate",
+        "Imdur"
+      ],
+      "canonical": "Isosorbide Mononitrate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "isotretinoin",
+        "13 cis retinoic acid"
+      ],
+      "brands": [
+        "Sotret"
+      ],
+      "canonical": "Isotretinoin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "itopride",
+        "itoprid"
+      ],
+      "brands": [
+        "Ganaton"
+      ],
+      "canonical": "Itopride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "itraconazole",
+        "itraconazol"
+      ],
+      "brands": [
+        "Itrasys",
+        "Sporanox",
+        "Afitra"
+      ],
+      "canonical": "Itraconazole",
+      "forms": [
+        "Cap."
+      ],
+      "lineage": {
+        "Afitra": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ivabradine",
+        "ivabradin"
+      ],
+      "brands": [
+        "Ivabrad"
+      ],
+      "canonical": "Ivabradine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "7.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ivermectin",
+        "ivermectine"
+      ],
+      "brands": [
+        "Ivermec",
+        "Ivecop"
+      ],
+      "canonical": "Ivermectin",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Ivecop": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "12 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ketoconazole",
+        "ketoconazol",
+        "keto"
+      ],
+      "brands": [
+        "Nizoral"
+      ],
+      "canonical": "Ketoconazole",
+      "forms": [
+        "Tab.",
+        "Cream"
+      ],
+      "strengths": [
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ketoprofen",
+        "ketoprofin"
+      ],
+      "brands": [
+        "Ketofan"
+      ],
+      "canonical": "Ketoprofen",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ketorolac",
+        "ketorolac tromethamine"
+      ],
+      "brands": [
+        "Ketorol"
+      ],
+      "canonical": "Ketorolac",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ketotifen",
+        "ketotifin"
+      ],
+      "brands": [
+        "Zaditen"
+      ],
+      "canonical": "Ketotifen",
+      "forms": [
+        "Tab.",
+        "Drops"
+      ],
+      "strengths": [
+        "1 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "l-carnitine",
+        "l carnitine",
+        "lcarnitine",
+        "l-carnitin",
+        "levocarnitine"
+      ],
+      "brands": [],
+      "canonical": "L-Carnitine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "labetalol",
+        "labetalol hydrochloride",
+        "labeta"
+      ],
+      "brands": [
+        "Lobet",
+        "Labebet"
+      ],
+      "canonical": "Labetalol",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Labebet": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lacosamide",
+        "lacosamid"
+      ],
+      "brands": [
+        "Vimpat"
+      ],
+      "canonical": "Lacosamide",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lactulose",
+        "lactulos"
+      ],
+      "brands": [
+        "Duphalac",
+        "Abloz",
+        "Actoluse",
+        "Adzolex-Plus"
+      ],
+      "canonical": "Lactulose",
+      "forms": [
+        "Syr."
+      ],
+      "generic_hidden": [
+        "Adzolex-Plus"
+      ],
+      "lineage": {
+        "Abloz": {
+          "src": "cdci-2026-08-31"
+        },
+        "Actoluse": {
+          "src": "cdci-2026-08-31"
+        },
+        "Adzolex-Plus": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "lamotrigine",
+        "lamotrigin"
+      ],
+      "brands": [
+        "Lamitor"
+      ],
+      "canonical": "Lamotrigine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lansoprazole",
+        "lansoprazol"
+      ],
+      "brands": [
+        "Lansol"
+      ],
+      "canonical": "Lansoprazole",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "15 mg",
+        "30 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "latanoprost",
+        "latanoprost eye drops"
+      ],
+      "brands": [
+        "Latoprost"
+      ],
+      "canonical": "Latanoprost",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "leflunomide",
+        "leflunomid"
+      ],
+      "brands": [
+        "Lefno"
+      ],
+      "canonical": "Leflunomide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "letrozole",
+        "letrozol"
+      ],
+      "brands": [
+        "Femara",
+        "Letroz",
+        "Celofem"
+      ],
+      "canonical": "Letrozole",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Celofem": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levetiracetam",
+        "levetirazetam"
+      ],
+      "brands": [
+        "Levipil",
+        "Keppra",
+        "Levesam"
+      ],
+      "canonical": "Levetiracetam",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Levesam": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "1000 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levocetirizine",
+        "levocetrizine",
+        "levo cetrizine"
+      ],
+      "brands": [
+        "Levocet",
+        "Xyzal"
+      ],
+      "canonical": "Levocetirizine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levodopa + carbidopa",
+        "levodopa+carbidopa",
+        "levodopa carbidopa",
+        "l dopa"
+      ],
+      "brands": [
+        "Syndopa"
+      ],
+      "canonical": "Levodopa + Carbidopa",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg/10 mg",
+        "250 mg/25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levofloxacin",
+        "levo",
+        "levoflox"
+      ],
+      "brands": [
+        "Levoflox",
+        "Loxof"
+      ],
+      "canonical": "Levofloxacin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levonorgestrel",
+        "levonorgestril"
+      ],
+      "brands": [
+        "i-pill"
+      ],
+      "canonical": "Levonorgestrel",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "levosalbutamol",
+        "levosalbuterol"
+      ],
+      "brands": [
+        "Levolin"
+      ],
+      "canonical": "Levosalbutamol",
+      "forms": [
+        "Syr.",
+        "Inhaler"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "levosulpiride",
+        "levosulpirid"
+      ],
+      "brands": [
+        "Levopraid"
+      ],
+      "canonical": "Levosulpiride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "linagliptin",
+        "linagliptine"
+      ],
+      "brands": [
+        "Trajenta"
+      ],
+      "canonical": "Linagliptin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "linezolid",
+        "linezolide",
+        "linizolid"
+      ],
+      "brands": [
+        "Lizolid",
+        "Zyvox"
+      ],
+      "canonical": "Linezolid",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "600 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "liquid paraffin",
+        "liquidparaffin",
+        "paraffin"
+      ],
+      "brands": [],
+      "canonical": "Liquid Paraffin",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "liraglutide",
+        "liraglutid",
+        "lira"
+      ],
+      "brands": [
+        "Victoza"
+      ],
+      "canonical": "Liraglutide",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "lisinopril",
+        "lisinopryl"
+      ],
+      "brands": [
+        "Zestril"
+      ],
+      "canonical": "Lisinopril",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lithium carbonate",
+        "lithiumcarbonate",
+        "lithium carbonat",
+        "lithium"
+      ],
+      "brands": [
+        "Lithosun"
+      ],
+      "canonical": "Lithium Carbonate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "loperamide",
+        "loperamid",
+        "loparamide"
+      ],
+      "brands": [
+        "Imodium",
+        "Eldoper",
+        "Lopidus"
+      ],
+      "canonical": "Loperamide",
+      "forms": [
+        "Cap.",
+        "Tab."
+      ],
+      "lineage": {
+        "Lopidus": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "loratadine",
+        "loratadin"
+      ],
+      "brands": [
+        "Lorfast"
+      ],
+      "canonical": "Loratadine",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lorazepam",
+        "lorazipam"
+      ],
+      "brands": [
+        "Ativan",
+        "Larpose",
+        "Loraz",
+        "Loxum"
+      ],
+      "canonical": "Lorazepam",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Loraz": {
+          "src": "cdci-2026-08-31"
+        },
+        "Loxum": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "lornoxicam",
+        "lornoxican"
+      ],
+      "brands": [
+        "Lornox"
+      ],
+      "canonical": "Lornoxicam",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "losartan",
+        "losartan"
+      ],
+      "brands": [
+        "Losar",
+        "Cozaar"
+      ],
+      "canonical": "Losartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "luliconazole",
+        "luliconazol",
+        "luliconazole cream"
+      ],
+      "brands": [
+        "Lulican"
+      ],
+      "canonical": "Luliconazole",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "magnesium",
+        "magnesium oxide"
+      ],
+      "brands": [
+        "Troymag"
+      ],
+      "canonical": "Magnesium",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Troymag": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "magnesium hydroxide",
+        "magnesiumhydroxide",
+        "magnesium hydroxid",
+        "milk of magnesia"
+      ],
+      "brands": [
+        "Milk of Magnesia"
+      ],
+      "canonical": "Magnesium Hydroxide",
+      "forms": [
+        "Susp."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "mebeverine",
+        "mebeverin"
+      ],
+      "brands": [
+        "Colospa"
+      ],
+      "canonical": "Mebeverine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "135 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "meclizine",
+        "meclizin",
+        "meclozine"
+      ],
+      "brands": [],
+      "canonical": "Meclizine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "medroxyprogesterone",
+        "medroxyprogesteron",
+        "medroxyprogesterone acetate",
+        "mpa"
+      ],
+      "brands": [
+        "Deviry",
+        "Provera",
+        "Empeea",
+        "Farlutal"
+      ],
+      "canonical": "Medroxyprogesterone",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Empeea": {
+          "src": "cdci-2026-08-31"
+        },
+        "Farlutal": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "mefenamic acid",
+        "mefenamicacid",
+        "mefanamic acid"
+      ],
+      "brands": [
+        "Meftal",
+        "Almefkem",
+        "Mefacid",
+        "Meflup"
+      ],
+      "canonical": "Mefenamic Acid",
+      "forms": [
+        "Tab.",
+        "Susp."
+      ],
+      "lineage": {
+        "Almefkem": {
+          "src": "cdci-2026-08-31"
+        },
+        "Mefacid": {
+          "src": "cdci-2026-08-31"
+        },
+        "Meflup": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "melatonin"
+      ],
+      "brands": [
+        "Meloset"
+      ],
+      "canonical": "Melatonin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "3 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "meloxicam",
+        "meloxican"
+      ],
+      "brands": [
+        "Mobic"
+      ],
+      "canonical": "Meloxicam",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "7.5 mg",
+        "15 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "memantine",
+        "memantin"
+      ],
+      "brands": [
+        "Admenta"
+      ],
+      "canonical": "Memantine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "meropenem",
+        "meropenum"
+      ],
+      "brands": [
+        "Meronem",
+        "Asmero"
+      ],
+      "canonical": "Meropenem",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Asmero": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg",
+        "1 g"
+      ]
+    },
+    {
+      "aliases": [
+        "mesalazine",
+        "mesalazin",
+        "mesalamine",
+        "5 asa"
+      ],
+      "brands": [
+        "Mesacol",
+        "Asacol"
+      ],
+      "canonical": "Mesalazine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Asacol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "400 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "metformin",
+        "metformine",
+        "glycomet"
+      ],
+      "brands": [
+        "Glycomet",
+        "Glyciphage",
+        "Bigomet",
+        "Exermet"
+      ],
+      "canonical": "Metformin",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Bigomet": {
+          "src": "cdci-2026-08-31"
+        },
+        "Exermet": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg",
+        "850 mg",
+        "1000 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methimazole",
+        "methimazol",
+        "thiamazole"
+      ],
+      "brands": [],
+      "canonical": "Methimazole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methocarbamol"
+      ],
+      "brands": [],
+      "canonical": "Methocarbamol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methotrexate",
+        "methotrexat",
+        "mtx"
+      ],
+      "brands": [
+        "Folitrax",
+        "Mexate",
+        "Oncotrex"
+      ],
+      "canonical": "Methotrexate",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Mexate": {
+          "src": "cdci-2026-08-31"
+        },
+        "Oncotrex": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2.5 mg",
+        "7.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methylcobalamin",
+        "methyl cobalamin",
+        "mecobalamin"
+      ],
+      "brands": [
+        "Nurokind"
+      ],
+      "canonical": "Methylcobalamin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "generic_hidden": [
+        "Nurokind"
+      ],
+      "strengths": [
+        "500 mcg",
+        "1500 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "methyldopa",
+        "methyl dopa"
+      ],
+      "brands": [
+        "Alphadopa",
+        "Aldomet"
+      ],
+      "canonical": "Methyldopa",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methylergometrine",
+        "methylergometrin",
+        "ergometrine"
+      ],
+      "brands": [
+        "Methergin"
+      ],
+      "canonical": "Methylergometrine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "0.125 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methylphenidate",
+        "methylphenidat",
+        "methyl phenidate"
+      ],
+      "brands": [
+        "Ritalin"
+      ],
+      "canonical": "Methylphenidate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "methylprednisolone",
+        "methylprednisolon",
+        "methyl prednisolone",
+        "methylpredisolone"
+      ],
+      "brands": [
+        "Medrol"
+      ],
+      "canonical": "Methylprednisolone",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg",
+        "16 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "metoclopramide",
+        "metoclopramid"
+      ],
+      "brands": [
+        "Perinorm",
+        "Reglan"
+      ],
+      "canonical": "Metoclopramide",
+      "forms": [
+        "Tab.",
+        "Syr.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "metoprolol",
+        "metoprolol succinate",
+        "metoprolol tartrate",
+        "metoprol"
+      ],
+      "brands": [
+        "Metolar",
+        "Betaloc"
+      ],
+      "canonical": "Metoprolol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "metronidazole",
+        "metronidazol",
+        "metro",
+        "metronidizole"
+      ],
+      "brands": [
+        "Flagyl",
+        "Metrogyl"
+      ],
+      "canonical": "Metronidazole",
+      "forms": [
+        "Tab.",
+        "Syr.",
+        "Inj."
+      ],
+      "strengths": [
+        "200 mg",
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "midazolam",
+        "midazalam"
+      ],
+      "brands": [
+        "Fulsed"
+      ],
+      "canonical": "Midazolam",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "mifepristone",
+        "mifepriston"
+      ],
+      "brands": [
+        "Mifegest",
+        "Abo Pill",
+        "Abortab",
+        "Mifeprin"
+      ],
+      "canonical": "Mifepristone",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Abo Pill": {
+          "src": "cdci-2026-08-31"
+        },
+        "Abortab": {
+          "src": "cdci-2026-08-31"
+        },
+        "Mifeprin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "minocycline",
+        "minocyclin",
+        "mino"
+      ],
+      "brands": [
+        "Cynomycin"
+      ],
+      "canonical": "Minocycline",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "mirabegron"
+      ],
+      "brands": [
+        "Betmiga"
+      ],
+      "canonical": "Mirabegron",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "mirtazapine",
+        "mirtazapin"
+      ],
+      "brands": [
+        "Mirtaz",
+        "Remeron"
+      ],
+      "canonical": "Mirtazapine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "7.5 mg",
+        "15 mg",
+        "30 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "misoprostol",
+        "miso"
+      ],
+      "brands": [
+        "Cytotec",
+        "Misoprost"
+      ],
+      "canonical": "Misoprostol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mcg",
+        "100 mcg",
+        "200 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "mometasone",
+        "mometason",
+        "mometasone furoate"
+      ],
+      "brands": [
+        "Elocon",
+        "Momesone"
+      ],
+      "canonical": "Mometasone",
+      "forms": [
+        "Cream",
+        "Oint."
+      ],
+      "strengths": [
+        "0.1%"
+      ]
+    },
+    {
+      "aliases": [
+        "montelukast",
+        "montelukast"
+      ],
+      "brands": [
+        "Montair",
+        "Montek"
+      ],
+      "canonical": "Montelukast",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "morphine",
+        "morphin",
+        "morphine sulfate"
+      ],
+      "brands": [],
+      "canonical": "Morphine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "mosapride",
+        "mosaprid"
+      ],
+      "brands": [
+        "Mosid"
+      ],
+      "canonical": "Mosapride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "moxifloxacin",
+        "moxiflox"
+      ],
+      "brands": [
+        "Avelox",
+        "Moxicip"
+      ],
+      "canonical": "Moxifloxacin",
+      "forms": [
+        "Tab.",
+        "Drops"
+      ],
+      "strengths": [
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "multivitamin",
+        "multi vitamin"
+      ],
+      "brands": [
+        "Supradyn"
+      ],
+      "canonical": "Multivitamin",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "mupirocin",
+        "mupirocin ointment"
+      ],
+      "brands": [
+        "Bactroban",
+        "T-Bact"
+      ],
+      "canonical": "Mupirocin",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": [
+        "2%"
+      ]
+    },
+    {
+      "aliases": [
+        "mycophenolate mofetil",
+        "mycophenolatemofetil",
+        "mmf"
+      ],
+      "brands": [
+        "Cellcept",
+        "Keycept"
+      ],
+      "canonical": "Mycophenolate Mofetil",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Keycept": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nalbuphine",
+        "nalbuphin"
+      ],
+      "brands": [
+        "Nubain"
+      ],
+      "canonical": "Nalbuphine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "naloxone",
+        "naloxon"
+      ],
+      "brands": [
+        "Narcan"
+      ],
+      "canonical": "Naloxone",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "naltrexone",
+        "naltrexon"
+      ],
+      "brands": [
+        "Naltima"
+      ],
+      "canonical": "Naltrexone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "naproxen",
+        "naproxen sodium"
+      ],
+      "brands": [
+        "Naprosyn"
+      ],
+      "canonical": "Naproxen",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nateglinide",
+        "nateglinid"
+      ],
+      "brands": [
+        "Starlix"
+      ],
+      "canonical": "Nateglinide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "60 mg",
+        "120 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nebivolol",
+        "nebivol"
+      ],
+      "brands": [
+        "Nebicard",
+        "Nebilet"
+      ],
+      "canonical": "Nebivolol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "neomycin",
+        "neomycin sulfate"
+      ],
+      "brands": [],
+      "canonical": "Neomycin",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "nicardipine",
+        "nicardipin"
+      ],
+      "brands": [],
+      "canonical": "Nicardipine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "nifedipine",
+        "nifedipin",
+        "nifedepine"
+      ],
+      "brands": [
+        "Depin",
+        "Nicardia",
+        "Depicor"
+      ],
+      "canonical": "Nifedipine",
+      "forms": [
+        "Tab.",
+        "Cap."
+      ],
+      "lineage": {
+        "Depicor": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nimesulide",
+        "nimesulid"
+      ],
+      "brands": [
+        "Nise"
+      ],
+      "canonical": "Nimesulide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nitrofurantoin",
+        "nitrofurantoine"
+      ],
+      "brands": [
+        "Martifur",
+        "Niftas",
+        "Niftran"
+      ],
+      "canonical": "Nitrofurantoin",
+      "forms": [
+        "Cap."
+      ],
+      "lineage": {
+        "Niftas": {
+          "src": "cdci-2026-08-31"
+        },
+        "Niftran": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "norethisterone",
+        "norethisteron",
+        "norethindrone"
+      ],
+      "brands": [
+        "Primolut-N"
+      ],
+      "canonical": "Norethisterone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "norfloxacin",
+        "norflox"
+      ],
+      "brands": [
+        "Norflox"
+      ],
+      "canonical": "Norfloxacin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "nortriptyline",
+        "nortriptylin",
+        "nortriptaline"
+      ],
+      "brands": [],
+      "canonical": "Nortriptyline",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ofloxacin",
+        "oflox",
+        "ofloxacine"
+      ],
+      "brands": [
+        "Oflox",
+        "Zanocin"
+      ],
+      "canonical": "Ofloxacin",
+      "forms": [
+        "Tab.",
+        "Drops"
+      ],
+      "strengths": [
+        "200 mg",
+        "400 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "olanzapine",
+        "olanzapin"
+      ],
+      "brands": [
+        "Oleanz",
+        "Zyprexa"
+      ],
+      "canonical": "Olanzapine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "olmesartan",
+        "olmesarten",
+        "olmesartan medoxomil"
+      ],
+      "brands": [
+        "Olmetor",
+        "Benicar"
+      ],
+      "canonical": "Olmesartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "olopatadine",
+        "olopatadin",
+        "olopatadine eye drops"
+      ],
+      "brands": [
+        "Patanol"
+      ],
+      "canonical": "Olopatadine",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "omega-3 fatty acids",
+        "omega-3fattyacids",
+        "omega 3 fatty acids",
+        "omega3 fatty acids",
+        "omega 3"
+      ],
+      "brands": [
+        "Maxepa"
+      ],
+      "canonical": "Omega-3 Fatty Acids",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "omeprazole",
+        "omeprazol",
+        "omepra zole"
+      ],
+      "brands": [
+        "Omez",
+        "Ocid"
+      ],
+      "canonical": "Omeprazole",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ondansetron",
+        "ondansetrone",
+        "ondan",
+        "emset"
+      ],
+      "brands": [
+        "Emset",
+        "Ondem",
+        "Emeset",
+        "Onkam",
+        "Zofer"
+      ],
+      "canonical": "Ondansetron",
+      "forms": [
+        "Tab.",
+        "Syr.",
+        "Inj."
+      ],
+      "lineage": {
+        "Emeset": {
+          "src": "cdci-2026-08-31"
+        },
+        "Onkam": {
+          "src": "cdci-2026-08-31"
+        },
+        "Zofer": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ORS",
+        "oral rehydration",
+        "electral"
+      ],
+      "brands": [
+        "Electral"
+      ],
+      "canonical": "ORS",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": [
+        "200 ml"
+      ]
+    },
+    {
+      "aliases": [
+        "oseltamivir",
+        "oseltamvir"
+      ],
+      "brands": [
+        "Tamiflu",
+        "Fluvir"
+      ],
+      "canonical": "Oseltamivir",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "75 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "oxcarbazepine",
+        "oxcarbazepin"
+      ],
+      "brands": [
+        "Trileptal"
+      ],
+      "canonical": "Oxcarbazepine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "150 mg",
+        "300 mg",
+        "600 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "oxybutynin",
+        "oxybutinin"
+      ],
+      "brands": [
+        "Ditropan"
+      ],
+      "canonical": "Oxybutynin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "oxymetazoline",
+        "oxymetazolin",
+        "oxymetazoline nasal"
+      ],
+      "brands": [
+        "Nasivion"
+      ],
+      "canonical": "Oxymetazoline",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "oxytocin",
+        "syntocinon"
+      ],
+      "brands": [
+        "Pitocin",
+        "Syntocinon",
+        "Gynotocin"
+      ],
+      "canonical": "Oxytocin",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Gynotocin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "paliperidone",
+        "paliperidon"
+      ],
+      "brands": [
+        "Invega"
+      ],
+      "canonical": "Paliperidone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "3 mg",
+        "6 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "palonosetron"
+      ],
+      "brands": [
+        "Palonoset"
+      ],
+      "canonical": "Palonosetron",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pancreatin",
+        "pancreatic enzymes"
+      ],
+      "brands": [
+        "Creon"
+      ],
+      "canonical": "Pancreatin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pantoprazole",
+        "pantop",
+        "panto"
+      ],
+      "brands": [
+        "Pan",
+        "Pantocid",
+        "Clipan",
+        "Eracid iv"
+      ],
+      "canonical": "Pantoprazole",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Clipan": {
+          "src": "cdci-2026-08-31"
+        },
+        "Eracid iv": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "paracetamol",
+        "paracetmol",
+        "paracitamol",
+        "para cetamol"
+      ],
+      "brands": [
+        "Crocin",
+        "Dolo",
+        "Calpol",
+        "Fepanil"
+      ],
+      "canonical": "Paracetamol",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Fepanil": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg",
+        "650 mg",
+        "120 mg/5ml"
+      ]
+    },
+    {
+      "aliases": [
+        "paroxetine",
+        "paroxetin"
+      ],
+      "brands": [
+        "Pexep",
+        "Paxil"
+      ],
+      "canonical": "Paroxetine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pentazocine",
+        "pentazocin"
+      ],
+      "brands": [
+        "Fortwin"
+      ],
+      "canonical": "Pentazocine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "perindopril",
+        "perindopryl"
+      ],
+      "brands": [
+        "Coversyl"
+      ],
+      "canonical": "Perindopril",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "permethrin",
+        "permethrin cream"
+      ],
+      "brands": [
+        "Permite"
+      ],
+      "canonical": "Permethrin",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": [
+        "5%"
+      ]
+    },
+    {
+      "aliases": [
+        "pethidine",
+        "pethidin",
+        "meperidine"
+      ],
+      "brands": [],
+      "canonical": "Pethidine",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pheniramine",
+        "pheniramin",
+        "avil"
+      ],
+      "brands": [
+        "Avil",
+        "Apvil",
+        "Eralet"
+      ],
+      "canonical": "Pheniramine",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Apvil": {
+          "src": "cdci-2026-08-31"
+        },
+        "Eralet": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "phenytoin",
+        "phenytoin sodium"
+      ],
+      "brands": [
+        "Eptoin",
+        "Dilantin",
+        "Epsolin",
+        "Phenykem"
+      ],
+      "canonical": "Phenytoin",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Epsolin": {
+          "src": "cdci-2026-08-31"
+        },
+        "Phenykem": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "phytomenadione",
+        "phytomenadion",
+        "vitamin k",
+        "vitamin k1"
+      ],
+      "brands": [
+        "Phyto K1"
+      ],
+      "canonical": "Phytomenadione",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Phyto K1": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pilocarpine",
+        "pilocarpin",
+        "pilocarpine eye drops"
+      ],
+      "brands": [
+        "Jogren",
+        "Pilotbg"
+      ],
+      "canonical": "Pilocarpine",
+      "forms": [
+        "Drops"
+      ],
+      "lineage": {
+        "Jogren": {
+          "src": "cdci-2026-08-31"
+        },
+        "Pilotbg": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pimecrolimus",
+        "pimecrolimus cream"
+      ],
+      "brands": [
+        "Elidel"
+      ],
+      "canonical": "Pimecrolimus",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pioglitazone",
+        "pioglitazon",
+        "pio"
+      ],
+      "brands": [
+        "Pioz",
+        "Actos"
+      ],
+      "canonical": "Pioglitazone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "15 mg",
+        "30 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "piperacillin + tazobactam",
+        "piperacillin+tazobactam",
+        "piperacillin tazobactam",
+        "pip tazo",
+        "ptz"
+      ],
+      "brands": [
+        "Tazact",
+        "Zosyn"
+      ],
+      "canonical": "Piperacillin + Tazobactam",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "4.5 g"
+      ]
+    },
+    {
+      "aliases": [
+        "piroxicam",
+        "piroxican"
+      ],
+      "brands": [
+        "Pirox"
+      ],
+      "canonical": "Piroxicam",
+      "forms": [
+        "Cap.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pitavastatin",
+        "pitavastatine",
+        "pitava"
+      ],
+      "brands": [
+        "Livalo"
+      ],
+      "canonical": "Pitavastatin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "potassium chloride",
+        "potassiumchloride",
+        "potassium chlorid",
+        "kcl"
+      ],
+      "brands": [
+        "Potplus"
+      ],
+      "canonical": "Potassium Chloride",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Potplus": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "potassium magnesium citrate",
+        "magnesium citrate",
+        "potassium citrate",
+        "alkaston",
+        "citrate",
+        "citralka"
+      ],
+      "brands": [
+        "Alkaston",
+        "Citralka",
+        "Ston-1"
+      ],
+      "canonical": "Potassium Magnesium Citrate",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": [
+        "15 ml",
+        "200 ml"
+      ]
+    },
+    {
+      "aliases": [
+        "povidone iodine",
+        "povidoneiodine",
+        "povidone iodin"
+      ],
+      "brands": [
+        "Betadine"
+      ],
+      "canonical": "Povidone Iodine",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "pramipexole",
+        "pramipexol"
+      ],
+      "brands": [
+        "Pramipex"
+      ],
+      "canonical": "Pramipexole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.125 mg",
+        "0.25 mg",
+        "0.5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "prasugrel",
+        "prasugril"
+      ],
+      "brands": [
+        "Prasita"
+      ],
+      "canonical": "Prasugrel",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pravastatin",
+        "pravastatine",
+        "prava"
+      ],
+      "brands": [
+        "Pravachol"
+      ],
+      "canonical": "Pravastatin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "praziquantel",
+        "praziquantal"
+      ],
+      "brands": [
+        "Distocide"
+      ],
+      "canonical": "Praziquantel",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "600 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "prazosin",
+        "prazosin hydrochloride"
+      ],
+      "brands": [
+        "Minipress"
+      ],
+      "canonical": "Prazosin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "prednisolone",
+        "prednisolon"
+      ],
+      "brands": [
+        "Wysolone",
+        "Omnacortil"
+      ],
+      "canonical": "Prednisolone",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "prednisone",
+        "prednison"
+      ],
+      "brands": [
+        "Deltacortril"
+      ],
+      "canonical": "Prednisone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "procyclidine",
+        "procyclidin"
+      ],
+      "brands": [
+        "Kemadrin"
+      ],
+      "canonical": "Procyclidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "progesterone",
+        "progesteron",
+        "micronized progesterone"
+      ],
+      "brands": [
+        "Susten"
+      ],
+      "canonical": "Progesterone",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "promethazine",
+        "promethazin"
+      ],
+      "brands": [
+        "Phenergan"
+      ],
+      "canonical": "Promethazine",
+      "forms": [
+        "Tab.",
+        "Syr.",
+        "Inj."
+      ],
+      "strengths": [
+        "12.5 mg",
+        "25 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "propranolol",
+        "propanolol",
+        "propranol"
+      ],
+      "brands": [
+        "Inderal",
+        "Betacap"
+      ],
+      "canonical": "Propranolol",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Betacap": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "prucalopride",
+        "prucaloprid"
+      ],
+      "brands": [
+        "Resolor"
+      ],
+      "canonical": "Prucalopride",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pyrazinamide",
+        "pyrazinamid",
+        "pza"
+      ],
+      "brands": [
+        "Pyzina",
+        "Copyrazin",
+        "Macrozide"
+      ],
+      "canonical": "Pyrazinamide",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Copyrazin": {
+          "src": "cdci-2026-08-31"
+        },
+        "Macrozide": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg",
+        "750 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "pyridoxine",
+        "pyridoxin",
+        "vitamin b6",
+        "vit b6"
+      ],
+      "brands": [
+        "Benadon"
+      ],
+      "canonical": "Pyridoxine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "quetiapine",
+        "quetiapin"
+      ],
+      "brands": [
+        "Qutipin",
+        "Seroquel"
+      ],
+      "canonical": "Quetiapine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rabeprazole",
+        "rabeprazol",
+        "rabe"
+      ],
+      "brands": [
+        "Razo",
+        "Rabium"
+      ],
+      "canonical": "Rabeprazole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "racecadotril"
+      ],
+      "brands": [
+        "Redotil"
+      ],
+      "canonical": "Racecadotril",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ramipril",
+        "ramipryl"
+      ],
+      "brands": [
+        "Cardace"
+      ],
+      "canonical": "Ramipril",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1.25 mg",
+        "2.5 mg",
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ranitidine",
+        "rantidine",
+        "ranitidin"
+      ],
+      "brands": [
+        "Aciloc",
+        "Rantac"
+      ],
+      "canonical": "Ranitidine",
+      "forms": [
+        "Tab.",
+        "Syr.",
+        "Inj."
+      ],
+      "strengths": [
+        "150 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "repaglinide",
+        "repaglinid"
+      ],
+      "brands": [
+        "Eujenta"
+      ],
+      "canonical": "Repaglinide",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.5 mg",
+        "1 mg",
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "riboflavin",
+        "vitamin b2",
+        "vit b2"
+      ],
+      "brands": [],
+      "canonical": "Riboflavin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rifampicin",
+        "rifampin",
+        "rifa",
+        "rifampicine"
+      ],
+      "brands": [
+        "Rimactane",
+        "Macox"
+      ],
+      "canonical": "Rifampicin",
+      "forms": [
+        "Cap.",
+        "Syr."
+      ],
+      "lineage": {
+        "Macox": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "150 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rifaximin",
+        "rifaximine"
+      ],
+      "brands": [
+        "Rifagut"
+      ],
+      "canonical": "Rifaximin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "200 mg",
+        "550 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "risedronate",
+        "risedronat",
+        "risedronic acid"
+      ],
+      "brands": [
+        "Actonel"
+      ],
+      "canonical": "Risedronate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "35 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "risperidone",
+        "risperidon"
+      ],
+      "brands": [
+        "Sizodon",
+        "Risperdal",
+        "Riscon"
+      ],
+      "canonical": "Risperidone",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Riscon": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rituximab"
+      ],
+      "brands": [
+        "Mabthera",
+        "Ikgdar",
+        "Reditux",
+        "Ristova"
+      ],
+      "canonical": "Rituximab",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Ikgdar": {
+          "src": "cdci-2026-08-31"
+        },
+        "Reditux": {
+          "src": "cdci-2026-08-31"
+        },
+        "Ristova": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "rivaroxaban",
+        "rivaroxiban"
+      ],
+      "brands": [
+        "Xarelto"
+      ],
+      "canonical": "Rivaroxaban",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "15 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rivastigmine",
+        "rivastigmin"
+      ],
+      "brands": [
+        "Rivamer"
+      ],
+      "canonical": "Rivastigmine",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "1.5 mg",
+        "3 mg",
+        "4.5 mg",
+        "6 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rizatriptan",
+        "rizatriptin"
+      ],
+      "brands": [
+        "Rizact"
+      ],
+      "canonical": "Rizatriptan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ropinirole",
+        "ropinirol"
+      ],
+      "brands": [
+        "Ropark"
+      ],
+      "canonical": "Ropinirole",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.25 mg",
+        "0.5 mg",
+        "1 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "rosuvastatin",
+        "rosuvastatine",
+        "rosuva"
+      ],
+      "brands": [
+        "Rosuvas",
+        "Crestor"
+      ],
+      "canonical": "Rosuvastatin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sacubitril + valsartan",
+        "sacubitril+valsartan",
+        "sacubitril valsartan",
+        "arni"
+      ],
+      "brands": [
+        "Vymada"
+      ],
+      "canonical": "Sacubitril + Valsartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg",
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "salbutamol",
+        "salbutamol",
+        "astalin"
+      ],
+      "brands": [
+        "Asthalin"
+      ],
+      "canonical": "Salbutamol",
+      "forms": [
+        "Syr.",
+        "Inj."
+      ],
+      "strengths": [
+        "2 mg/5ml",
+        "100 mcg/dose"
+      ]
+    },
+    {
+      "aliases": [
+        "salicylic acid",
+        "salicylicacid",
+        "salicyclic acid"
+      ],
+      "brands": [
+        "Salicylix"
+      ],
+      "canonical": "Salicylic Acid",
+      "forms": [
+        "Oint."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "salmeterol",
+        "salmeterol xinafoate"
+      ],
+      "brands": [
+        "Serevent"
+      ],
+      "canonical": "Salmeterol",
+      "forms": [
+        "Inhaler"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "saxagliptin",
+        "saxagliptine"
+      ],
+      "brands": [
+        "Onglyza"
+      ],
+      "canonical": "Saxagliptin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "semaglutide",
+        "semaglutid",
+        "sema"
+      ],
+      "brands": [
+        "Ozempic",
+        "Rybelsus"
+      ],
+      "canonical": "Semaglutide",
+      "forms": [
+        "Inj.",
+        "Tab."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "senna",
+        "sennosides"
+      ],
+      "brands": [
+        "Senokot"
+      ],
+      "canonical": "Senna",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "sertaconazole",
+        "sertaconazol",
+        "sertaconazole nitrate"
+      ],
+      "brands": [
+        "Dermofix"
+      ],
+      "canonical": "Sertaconazole",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "sertraline",
+        "sertralin"
+      ],
+      "brands": [
+        "Serlift",
+        "Daxid"
+      ],
+      "canonical": "Sertraline",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sevelamer",
+        "sevelamer carbonate"
+      ],
+      "brands": [
+        "Renagel"
+      ],
+      "canonical": "Sevelamer",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "400 mg",
+        "800 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sildenafil",
+        "sildenafil citrate"
+      ],
+      "brands": [
+        "Penegra"
+      ],
+      "canonical": "Sildenafil",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "silodosin"
+      ],
+      "brands": [
+        "Silodal"
+      ],
+      "canonical": "Silodosin",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "silver sulfadiazine",
+        "silversulfadiazine",
+        "silver sulfadiazin",
+        "silver sulphadiazine"
+      ],
+      "brands": [
+        "Silverex"
+      ],
+      "canonical": "Silver Sulfadiazine",
+      "forms": [
+        "Cream"
+      ],
+      "strengths": [
+        "1%"
+      ]
+    },
+    {
+      "aliases": [
+        "simethicone",
+        "simethicon"
+      ],
+      "brands": [
+        "Neopeptine"
+      ],
+      "canonical": "Simethicone",
+      "forms": [
+        "Tab.",
+        "Drops"
+      ],
+      "generic_hidden": [
+        "Neopeptine"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "simvastatin",
+        "simvastatine",
+        "simva"
+      ],
+      "brands": [
+        "Simvotin"
+      ],
+      "canonical": "Simvastatin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sitagliptin",
+        "sitagliptin phosphate"
+      ],
+      "brands": [
+        "Januvia",
+        "Istavel"
+      ],
+      "canonical": "Sitagliptin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sodium bicarbonate",
+        "sodiumbicarbonate",
+        "sodium bicarbonat",
+        "baking soda"
+      ],
+      "brands": [
+        "Auxisoda"
+      ],
+      "canonical": "Sodium Bicarbonate",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Auxisoda": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sodium cromoglycate",
+        "sodiumcromoglycate",
+        "sodium cromoglycat",
+        "cromolyn"
+      ],
+      "brands": [
+        "Cromal"
+      ],
+      "canonical": "Sodium Cromoglycate",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "sodium picosulfate",
+        "sodiumpicosulfate",
+        "sodium picosulfat",
+        "picosulfate"
+      ],
+      "brands": [],
+      "canonical": "Sodium Picosulfate",
+      "forms": [
+        "Syr."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "sodium valproate",
+        "sodiumvalproate",
+        "sodium valproat",
+        "valproate"
+      ],
+      "brands": [
+        "Valparin",
+        "Encorate"
+      ],
+      "canonical": "Sodium Valproate",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "strengths": [
+        "200 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "solifenacin",
+        "solfenacin"
+      ],
+      "brands": [
+        "Soliten"
+      ],
+      "canonical": "Solifenacin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "spironolactone",
+        "spironolacton",
+        "spirono"
+      ],
+      "brands": [
+        "Aldactone"
+      ],
+      "canonical": "Spironolactone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sucralfate",
+        "sucralfat"
+      ],
+      "brands": [
+        "Sucral"
+      ],
+      "canonical": "Sucralfate",
+      "forms": [
+        "Tab.",
+        "Susp."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "sulfasalazine",
+        "sulfasalazin",
+        "sulphasalazine"
+      ],
+      "brands": [
+        "Saaz"
+      ],
+      "canonical": "Sulfasalazine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "sumatriptan",
+        "sumatriptin"
+      ],
+      "brands": [
+        "Suminat",
+        "Sumisun",
+        "Sumitrex"
+      ],
+      "canonical": "Sumatriptan",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Sumisun": {
+          "src": "cdci-2026-08-31"
+        },
+        "Sumitrex": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tacrolimus",
+        "tacrolimus ointment"
+      ],
+      "brands": [
+        "Protopic",
+        "Advagraf",
+        "Tacrograf"
+      ],
+      "canonical": "Tacrolimus",
+      "forms": [
+        "Oint."
+      ],
+      "lineage": {
+        "Advagraf": {
+          "src": "cdci-2026-08-31"
+        },
+        "Tacrograf": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tadalafil",
+        "tadalfil"
+      ],
+      "brands": [
+        "Tadalis"
+      ],
+      "canonical": "Tadalafil",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg",
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tamoxifen",
+        "tamoxifen citrate"
+      ],
+      "brands": [
+        "Nolvadex"
+      ],
+      "canonical": "Tamoxifen",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tamsulosin",
+        "tamsulocin",
+        "tam sulosin",
+        "tamsulsin",
+        "tamsolosin"
+      ],
+      "brands": [],
+      "canonical": "Tamsulosin",
+      "forms": [
+        "Tab.",
+        "Cap."
+      ],
+      "strengths": [
+        "0.4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tapentadol"
+      ],
+      "brands": [
+        "Tapal"
+      ],
+      "canonical": "Tapentadol",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg",
+        "75 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "telmisartan",
+        "telmisarten"
+      ],
+      "brands": [
+        "Telma",
+        "Tazloc",
+        "Extel",
+        "Hytel"
+      ],
+      "canonical": "Telmisartan",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Extel": {
+          "src": "cdci-2026-08-31"
+        },
+        "Hytel": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg",
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "teneligliptin",
+        "teneligliptine"
+      ],
+      "brands": [
+        "Teniva",
+        "Dynaglipt",
+        "Gliptinita",
+        "Joten"
+      ],
+      "canonical": "Teneligliptin",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Dynaglipt": {
+          "src": "cdci-2026-08-31"
+        },
+        "Gliptinita": {
+          "src": "cdci-2026-08-31"
+        },
+        "Joten": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "terazosin",
+        "terazosin hydrochloride"
+      ],
+      "brands": [
+        "Hytrin"
+      ],
+      "canonical": "Terazosin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "terbinafine",
+        "terbinafin"
+      ],
+      "brands": [
+        "Terbicip",
+        "Lamisil"
+      ],
+      "canonical": "Terbinafine",
+      "forms": [
+        "Tab.",
+        "Cream"
+      ],
+      "strengths": [
+        "250 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "terbutaline",
+        "terbutalin"
+      ],
+      "brands": [
+        "Bricanyl"
+      ],
+      "canonical": "Terbutaline",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "2.5 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "teriparatide",
+        "teriparatid"
+      ],
+      "brands": [
+        "Forteo"
+      ],
+      "canonical": "Teriparatide",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "testosterone",
+        "testosteron"
+      ],
+      "brands": [
+        "Sustanon"
+      ],
+      "canonical": "Testosterone",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tetracycline",
+        "tetracyclin",
+        "tetracylin"
+      ],
+      "brands": [],
+      "canonical": "Tetracycline",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "250 mg",
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "theophylline",
+        "theophyllin",
+        "theophylin"
+      ],
+      "brands": [],
+      "canonical": "Theophylline",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "thiamine",
+        "thiamin",
+        "vitamin b1",
+        "vit b1"
+      ],
+      "brands": [
+        "Amintoz"
+      ],
+      "canonical": "Thiamine",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Amintoz": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "10 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "thiocolchicoside",
+        "thiocolchicosid"
+      ],
+      "brands": [
+        "Myoril"
+      ],
+      "canonical": "Thiocolchicoside",
+      "forms": [
+        "Cap.",
+        "Inj."
+      ],
+      "strengths": [
+        "4 mg",
+        "8 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "thyroxine",
+        "thyroxin",
+        "eltroxin"
+      ],
+      "brands": [
+        "Eltroxin",
+        "Thyronorm"
+      ],
+      "canonical": "Thyroxine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mcg",
+        "50 mcg",
+        "100 mcg"
+      ]
+    },
+    {
+      "aliases": [
+        "ticagrelor",
+        "ticagrelar"
+      ],
+      "brands": [
+        "Brilinta"
+      ],
+      "canonical": "Ticagrelor",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "90 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ticlopidine",
+        "ticlopidin"
+      ],
+      "brands": [
+        "Ticlid"
+      ],
+      "canonical": "Ticlopidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "250 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "timolol",
+        "timolol maleate"
+      ],
+      "brands": [
+        "Timoptol"
+      ],
+      "canonical": "Timolol",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tiotropium",
+        "tiotropium bromide"
+      ],
+      "brands": [
+        "Spiriva",
+        "Tiova"
+      ],
+      "canonical": "Tiotropium",
+      "forms": [
+        "Inhaler"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tirzepatide",
+        "tirzepatid",
+        "tirze"
+      ],
+      "brands": [
+        "Mounjaro"
+      ],
+      "canonical": "Tirzepatide",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tizanidine",
+        "tizanidin"
+      ],
+      "brands": [
+        "Tizan"
+      ],
+      "canonical": "Tizanidine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tofacitinib",
+        "tofacitinib citrate"
+      ],
+      "brands": [
+        "Tofajak"
+      ],
+      "canonical": "Tofacitinib",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tolterodine",
+        "tolterodin"
+      ],
+      "brands": [
+        "Detrol"
+      ],
+      "canonical": "Tolterodine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "2 mg",
+        "4 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "topiramate",
+        "topiramat"
+      ],
+      "brands": [
+        "Topamac",
+        "Topamax"
+      ],
+      "canonical": "Topiramate",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "torsemide",
+        "torsemid",
+        "torasemide"
+      ],
+      "brands": [
+        "Dytor"
+      ],
+      "canonical": "Torsemide",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg",
+        "40 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tramadol",
+        "tramadol"
+      ],
+      "brands": [
+        "Tramazac",
+        "Dolfre",
+        "Dolotram"
+      ],
+      "canonical": "Tramadol",
+      "forms": [
+        "Cap.",
+        "Inj."
+      ],
+      "lineage": {
+        "Dolfre": {
+          "src": "cdci-2026-08-31"
+        },
+        "Dolotram": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "50 mg",
+        "100 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tramadol + paracetamol"
+      ],
+      "brands": [
+        "Ultracet"
+      ],
+      "canonical": "Tramadol + Paracetamol",
+      "forms": [],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "tranexamic acid",
+        "tranexamicacid",
+        "txa"
+      ],
+      "brands": [
+        "Trapic",
+        "Rheonex",
+        "T-Stat"
+      ],
+      "canonical": "Tranexamic Acid",
+      "forms": [
+        "Tab.",
+        "Inj."
+      ],
+      "lineage": {
+        "Rheonex": {
+          "src": "cdci-2026-08-31"
+        },
+        "T-Stat": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "trazodone",
+        "trazodon"
+      ],
+      "brands": [
+        "Trazonil"
+      ],
+      "canonical": "Trazodone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "25 mg",
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "tretinoin",
+        "retinoic acid"
+      ],
+      "brands": [
+        "Retino-A",
+        "CA Atra"
+      ],
+      "canonical": "Tretinoin",
+      "forms": [
+        "Cream"
+      ],
+      "lineage": {
+        "CA Atra": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "trifluoperazine",
+        "trifluoperazin"
+      ],
+      "brands": [],
+      "canonical": "Trifluoperazine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "trihexyphenidyl",
+        "trihexyphenidil"
+      ],
+      "brands": [
+        "Pacitane",
+        "Heksi",
+        "Parkitane"
+      ],
+      "canonical": "Trihexyphenidyl",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Heksi": {
+          "src": "cdci-2026-08-31"
+        },
+        "Parkitane": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "2 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "trimebutine",
+        "trimebutin"
+      ],
+      "brands": [],
+      "canonical": "Trimebutine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "ursodeoxycholic acid",
+        "ursodeoxycholicacid",
+        "udca",
+        "ursodiol"
+      ],
+      "brands": [
+        "Udiliv"
+      ],
+      "canonical": "Ursodeoxycholic Acid",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "150 mg",
+        "300 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "valacyclovir",
+        "valaciclovir"
+      ],
+      "brands": [
+        "Valcivir"
+      ],
+      "canonical": "Valacyclovir",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "500 mg",
+        "1000 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "valsartan",
+        "valsarten"
+      ],
+      "brands": [
+        "Diovan",
+        "Valzaar"
+      ],
+      "canonical": "Valsartan",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "40 mg",
+        "80 mg",
+        "160 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "vancomycin",
+        "vancomycine",
+        "vanco"
+      ],
+      "brands": [
+        "Vancocin"
+      ],
+      "canonical": "Vancomycin",
+      "forms": [
+        "Inj."
+      ],
+      "strengths": [
+        "500 mg",
+        "1 g"
+      ]
+    },
+    {
+      "aliases": [
+        "vardenafil"
+      ],
+      "brands": [
+        "Levitra"
+      ],
+      "canonical": "Vardenafil",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "10 mg",
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "venlafaxine",
+        "venlafaxin"
+      ],
+      "brands": [
+        "Venlor",
+        "Veniz"
+      ],
+      "canonical": "Venlafaxine",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "37.5 mg",
+        "75 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "verapamil",
+        "verapamil hydrochloride"
+      ],
+      "brands": [
+        "Calaptin",
+        "Isoptin",
+        "Vasopten"
+      ],
+      "canonical": "Verapamil",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Vasopten": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "40 mg",
+        "80 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "vildagliptin",
+        "vildagliptine"
+      ],
+      "brands": [
+        "Galvus"
+      ],
+      "canonical": "Vildagliptin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "50 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "vitamin a",
+        "retinol"
+      ],
+      "brands": [
+        "Aquasol A"
+      ],
+      "canonical": "Vitamin A",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "50000 IU"
+      ]
+    },
+    {
+      "aliases": [
+        "vitamin c",
+        "vit c",
+        "limcee"
+      ],
+      "brands": [
+        "Limcee",
+        "Celin"
+      ],
+      "canonical": "Vitamin C",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "500 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "vitamin e",
+        "tocopherol"
+      ],
+      "brands": [
+        "Evion"
+      ],
+      "canonical": "Vitamin E",
+      "forms": [
+        "Cap."
+      ],
+      "strengths": [
+        "200 IU",
+        "400 IU"
+      ]
+    },
+    {
+      "aliases": [
+        "voglibose",
+        "voglibos",
+        "vogli"
+      ],
+      "brands": [
+        "Volix"
+      ],
+      "canonical": "Voglibose",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "0.2 mg",
+        "0.3 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "warfarin",
+        "warfarin sodium"
+      ],
+      "brands": [
+        "Warf",
+        "Uniwarfin"
+      ],
+      "canonical": "Warfarin",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "1 mg",
+        "2 mg",
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "xylometazoline",
+        "xylometazolin",
+        "xylometazoline nasal"
+      ],
+      "brands": [
+        "Otrivin"
+      ],
+      "canonical": "Xylometazoline",
+      "forms": [
+        "Drops"
+      ],
+      "strengths": []
+    },
+    {
+      "aliases": [
+        "zinc",
+        "zinconia"
+      ],
+      "brands": [
+        "Zinconia",
+        "Ozink",
+        "Warzinc",
+        "Wilzin"
+      ],
+      "canonical": "Zinc",
+      "forms": [
+        "Tab.",
+        "Syr."
+      ],
+      "lineage": {
+        "Ozink": {
+          "src": "cdci-2026-08-31"
+        },
+        "Warzinc": {
+          "src": "cdci-2026-08-31"
+        },
+        "Wilzin": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "20 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "zoledronic acid",
+        "zoledronicacid",
+        "zoledronate"
+      ],
+      "brands": [
+        "Aclasta",
+        "Zometa",
+        "Cezol"
+      ],
+      "canonical": "Zoledronic Acid",
+      "forms": [
+        "Inj."
+      ],
+      "lineage": {
+        "Cezol": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "zolpidem",
+        "zolpidem tartrate"
+      ],
+      "brands": [
+        "Zolfresh",
+        "Zanlop"
+      ],
+      "canonical": "Zolpidem",
+      "forms": [
+        "Tab."
+      ],
+      "lineage": {
+        "Zanlop": {
+          "src": "cdci-2026-08-31"
+        }
+      },
+      "strengths": [
+        "5 mg",
+        "10 mg"
+      ]
+    },
+    {
+      "aliases": [
+        "zopiclone",
+        "zopiclon"
+      ],
+      "brands": [
+        "Zopicon"
+      ],
+      "canonical": "Zopiclone",
+      "forms": [
+        "Tab."
+      ],
+      "strengths": [
+        "7.5 mg"
+      ]
+    }
+  ],
+  "version": "1.4.0",
+  "sources": [
+    {
+      "brands_added": 155,
+      "conflict_map_sha256": "bcff12c0b50449b359d107e3eaff5522fdf0235cf7bd8b70d8f91a31784b5807",
+      "id": "cdci-2026-08-31",
+      "input_sha256": "2a1861348337ebc3762fae42b1520c36aff3266de635c687f436c0ea1cd57686",
+      "licence": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — C-DAC/NRCeS; redistribution within India",
+      "merged_at": "2026-10-17T09:51:45Z",
+      "name": "Common Drug Codes for India (CDCI) Flat Files, 2026-08-31",
+      "rules": "g-1",
+      "url": "https://www.nrces.in/download/files/zip/CommonDrugCodesForIndia_FlatFilePackage.zip"
+    }
+  ]
+}

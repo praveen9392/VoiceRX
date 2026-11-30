@@ -1,0 +1,31 @@
+# VoiceRx – Scaler Build for Bharat
+# Standalone, zero-config single-command deployment:
+# Run: docker compose up -d --build
+# Open: http://localhost:8000 (or http://127.0.0.1:8000)
+
+name: voicerx
+services:
+  app:
+    build: .
+    image: voicerx:latest
+    container_name: voicerx-app
+    environment:
+      TZ: Asia/Kolkata
+      PORT: 8000
+      MULTI_CLINIC: 0
+      STT_ENGINE: auto
+      LLM_PROVIDER: openai
+    volumes:
+      - data:/data
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/health', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  data:

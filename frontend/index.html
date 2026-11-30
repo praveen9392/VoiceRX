@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VoiceRx – Voice-First Clinic Operating System (Build for Bharat)</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+  
+  <link rel="stylesheet" href="voicerx.css?v=3" />
+</head>
+<body>
+
+  <!-- 1. LEFT GLOBAL NAVIGATION SIDEBAR -->
+  <aside class="vrx-sidebar no-print">
+    <div class="vrx-sidebar-brand">
+      <div class="vrx-brand-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+          <line x1="12" x2="12" y1="19" y2="22"/>
+        </svg>
+      </div>
+      <div>
+        <div class="vrx-brand-title">VoiceRx</div>
+        <div class="vrx-brand-sub">Build for Bharat</div>
+      </div>
+    </div>
+
+    <!-- Navigation Menu Items -->
+    <nav class="vrx-sidebar-nav">
+      <a class="nav-item active" data-view="dashboard" id="navDashboard">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Dashboard
+      </a>
+
+      <a class="nav-item" data-view="patients" id="navPatients">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Patient Directory
+        <span class="nav-badge" id="navPatientCount">4</span>
+      </a>
+
+      <a class="nav-item" data-view="consultation" id="navConsultation">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+        Voice Consultation
+        <span class="nav-badge" style="background:#fef2f2; color:#dc2626;">Live</span>
+      </a>
+
+      <a class="nav-item" data-view="prescription" id="navPrescription">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Digital Prescription
+      </a>
+    </nav>
+
+    <!-- Doctor Profile in Sidebar Footer -->
+    <div class="vrx-sidebar-footer">
+      <div class="doc-avatar">DR</div>
+      <div class="doc-info">
+        <span class="doc-name" id="sideDocName">Dr. Ramesh Sharma</span>
+        <span class="doc-clinic" id="sideClinicName">Bharat Care Clinic</span>
+      </div>
+      <button id="btnOpenDocSettings" type="button" class="btn btn-ghost btn-xs" style="margin-left:auto;" title="Edit Clinic Settings">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- 2. MAIN APPLICATION CONTAINER -->
+  <div class="vrx-app-container">
+
+    <!-- TOP HEADER -->
+    <header class="vrx-header no-print">
+      <div class="header-left">
+        <h1 id="viewHeadingTitle">Clinic Overview & Dashboard</h1>
+        <p id="viewHeadingSub">Welcome back, Dr. Ramesh Sharma · General OPD Practice</p>
+      </div>
+
+      <div class="header-actions">
+        <button id="btnQuickAddPatient" type="button" class="btn btn-secondary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Add New Patient
+        </button>
+        <button id="btnStartVoiceConsult" type="button" class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg>
+          Start Voice Consultation
+        </button>
+      </div>
+    </header>
+
+    <!-- VIEW 1: DASHBOARD TAB -->
+    <section id="viewDashboard" class="tab-view">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon blue">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" id="dashTotalPatients">1,248</div>
+            <div class="stat-label">Total Registered Patients</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" id="dashTodayCount">14</div>
+            <div class="stat-label">Today's Consultations</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">98.2%</div>
+            <div class="stat-label">Indian Rx Accuracy</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon amber">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="stat-value">42 sec</div>
+            <div class="stat-label">Average Consultation Time</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-sections">
+        <!-- Today's Queue -->
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Today's Patient Queue</h3>
+            <span class="badge-tag consulting">4 Patients Waiting</span>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>OP / ID</th>
+                <th>Patient Name</th>
+                <th>Age / Sex</th>
+                <th>Condition / Complaint</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="todayQueueBody">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Right Quick Action Widget -->
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div class="hero-dictate-banner">
+            <h4>Voice-First OPD Dictation</h4>
+            <p>Simply dictate the entire visit in natural English/Hindi. VoiceRx automatically extracts vitals, diagnosis, dosage schedules, and verifies against Indian pharmacopeia.</p>
+            <button id="btnBannerStartDictate" type="button" class="btn btn-secondary" style="align-self:flex-start;">
+              🎙️ Open Voice Studio
+            </button>
+          </div>
+
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Verified Drug Catalog</h3>
+              <span class="badge-tag completed">448+ Drugs</span>
+            </div>
+            <p style="font-size:12px; color:#64748b; line-height:1.5;">Indian CDSCO verified brand and generic database active: Dolo 650, Paracetamol, Azithral, Pan-40, Augmentin, Cetirizine, and Montair-LC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: PATIENT DIRECTORY & REGISTRATION TAB -->
+    <section id="viewPatients" class="tab-view" hidden>
+      <div class="dash-card">
+        <div class="dash-card-header">
+          <div>
+            <h3>Patient Directory & Registry</h3>
+            <p style="font-size:12px; color:#64748b;">Manage and search all registered patients across your clinic</p>
+          </div>
+          <button id="btnOpenAddPatientModal" type="button" class="btn btn-primary">
+            + Add New Patient
+          </button>
+        </div>
+
+        <div class="search-filter-bar">
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="patientSearchInput" placeholder="Search by Patient Name, OP ID, or Phone..." />
+          </div>
+        </div>
+
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>OP ID</th>
+              <th>Patient Name</th>
+              <th>Age / Gender</th>
+              <th>Contact Phone</th>
+              <th>Chief Complaint</th>
+              <th>Registered Date</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="patientDirectoryBody">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- VIEW 3: VOICE-FIRST CONSULTATION SUITE TAB -->
+    <section id="viewConsultation" class="tab-view" hidden>
+      <div class="consultation-layout">
+        
+        <!-- Left: Selected Patient Context & Vitals Form -->
+        <div class="patient-context-box">
+          <div class="patient-profile-header">
+            <div class="patient-avatar-lg" id="cPatientAvatar">RS</div>
+            <div class="patient-titles">
+              <h3 id="cPatientName">Rahul Sharma</h3>
+              <span id="cPatientMeta">45 Y / Male · OP: VRX-102</span>
+            </div>
+          </div>
+
+          <div class="form-group-stack">
+            <div class="form-item">
+              <label>Phone Number</label>
+              <input type="text" id="cPatientPhone" class="form-input" value="+91 98765 43210" />
+            </div>
+
+            <div class="form-item">
+              <label>Vitals Signs (Examination)</label>
+              <div class="vitals-subgrid">
+                <div class="v-tile">
+                  <span>BP</span>
+                  <input type="text" id="vBp" value="120/80" />
+                  <small>mmHg</small>
+                </div>
+                <div class="v-tile">
+                  <span>Pulse</span>
+                  <input type="text" id="vPulse" value="72" />
+                  <small>/min</small>
+                </div>
+                <div class="v-tile">
+                  <span>Temp</span>
+                  <input type="text" id="vTemp" value="99.0" />
+                  <small>°F</small>
+                </div>
+                <div class="v-tile">
+                  <span>SpO2</span>
+                  <input type="text" id="vSpo2" value="98" />
+                  <small>%</small>
+                </div>
+                <div class="v-tile" style="grid-column: span 2;">
+                  <span>Weight</span>
+                  <input type="text" id="vWeight" value="68" />
+                  <small>kg</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-item">
+              <label>Chief Complaints & Symptoms</label>
+              <input type="text" id="cSymptoms" class="form-input" value="Acute fever, headache, bodyache since 2 days" />
+            </div>
+
+            <div class="form-item">
+              <label>Diagnosis & Clinical Impression</label>
+              <input type="text" id="cDiagnosis" class="form-input" value="Acute Viral Pharyngitis with tension headache" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Voice Microphone Hero & Smart Medicines Verification Table -->
+        <div class="consultation-main">
+          <!-- Prominent Voice Stage -->
+          <div class="mic-hero-card">
+            <button id="micBtn" class="mic-hero-btn" type="button" aria-label="Start voice dictation">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" x2="12" y1="19" y2="22"/>
+              </svg>
+            </button>
+            <span id="micStateLabel" class="mic-status-label">Tap to Dictate Prescription</span>
+            <span id="micTimer" class="mic-timer-ticker">00:00</span>
+
+            <div id="micWave" class="mic-waveform" hidden>
+              <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+              <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+              <span style="font-size:12px; font-weight:800; color:#dc2626; margin-left:8px;">LISTENING LIVE...</span>
+            </div>
+          </div>
+
+          <!-- Transcript & Demonstration Presets -->
+          <div class="transcript-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+              <span style="font-size:11px; font-weight:700; color:#475569; text-transform:uppercase;">Voice Transcript (Live Editable)</span>
+              <button id="btnClearTranscript" type="button" class="btn btn-ghost btn-xs">Clear</button>
+            </div>
+            <textarea id="transcriptTextarea" rows="3" placeholder="Speak into the microphone or click a sample scenario below..."></textarea>
+
+            <div class="scenario-buttons">
+              <button type="button" class="btn btn-secondary btn-xs" id="scenFever">💊 Scenario 1: Fever (Paracetamol + Cetirizine)</button>
+              <button type="button" class="btn btn-secondary btn-xs" id="scenInfection">💊 Scenario 2: Infection (Azithral + Dolo 650)</button>
+              <button type="button" class="btn btn-secondary btn-xs" id="scenUnmatched">⚠️ Scenario 3: Safety Check (Amoxicillin + Unmatched Drug)</button>
+            </div>
+          </div>
+
+          <!-- Recognized Medications with Traffic-Light Verification -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <div>
+                <h3>Prescribed Medications</h3>
+                <span style="font-size:11px; color:#64748b;">Verified against Indian Pharmacopeia database</span>
+              </div>
+              <div style="display:flex; gap:8px;">
+                <button id="btnAddMedRow" type="button" class="btn btn-secondary btn-xs">+ Add Medicine</button>
+                <button id="btnProcessVoice" type="button" class="btn btn-primary btn-xs">⚡ Process Dictation</button>
+              </div>
+            </div>
+
+            <!-- Legend -->
+            <div style="display:flex; gap:10px; margin-bottom:12px; font-size:11px; font-weight:700;">
+              <span class="status-badge matched">🟢 Matched</span>
+              <span class="status-badge confirm">🟡 Confirm Variant</span>
+              <span class="status-badge unmatched">🔴 Unmatched (Safety Check)</span>
+            </div>
+
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:30px;">#</th>
+                  <th>Medicine Name</th>
+                  <th>Strength</th>
+                  <th>Dosage</th>
+                  <th>Duration</th>
+                  <th>Verification Status</th>
+                  <th style="width:30px;"></th>
+                </tr>
+              </thead>
+              <tbody id="medRowsBody">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+
+            <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+              <button id="btnGenerateRxFromConsult" type="button" class="btn btn-success">
+                Generate Digital Prescription →
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VIEW 4: DIGITAL PRESCRIPTION TAB -->
+    <section id="viewPrescription" class="tab-view" hidden>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;" class="no-print">
+        <div>
+          <button id="btnBackToConsult" type="button" class="btn btn-secondary btn-xs">← Back to Consultation</button>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <button id="btnApprovePrescription" type="button" class="btn btn-success">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Approve & Sign Rx
+          </button>
+          <button id="btnPrintPrescription" type="button" class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+            Print Prescription / Save PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="prescription-view-wrap">
+        <article class="rx-paper" id="printableRxSheet">
+          <header class="rx-paper-head">
+            <div>
+              <h2 id="rxClinicTitle">BHARAT CARE MULTISPECIALITY CLINIC</h2>
+              <p id="rxClinicAddr">Plot 42, Metro Pillar 128, Main Ring Road, Lajpat Nagar, New Delhi - 110024</p>
+              <p><strong>Phone:</strong> +91 11 2684 9900 · <strong>Emergency:</strong> +91 98110 12345</p>
+            </div>
+            <div style="text-align:right;">
+              <h3 style="font-size:16px; font-weight:800; color:#0f172a;" id="rxDocTitle">Dr. Ramesh Sharma</h3>
+              <p style="font-size:11px; color:#475569;" id="rxDocQualTitle">MBBS, MD (General Medicine)</p>
+              <p style="font-size:11px; color:#475569;"><strong>Reg. No:</strong> DMC-48921/2012</p>
+            </div>
+          </header>
+
+          <div class="rx-meta-strip">
+            <div><strong>Patient:</strong> <span id="rxPName">Rahul Sharma</span></div>
+            <div><strong>Age / Sex:</strong> <span id="rxPAgeSex">45 Y / Male</span></div>
+            <div><strong>OP ID:</strong> <span id="rxPOp">VRX-102</span></div>
+            <div><strong>Date:</strong> <span id="rxPDate">30-Nov-2026</span></div>
+          </div>
+
+          <div class="rx-vitals-strip">
+            <div><span>BP:</span> <strong id="rxVitalsBp">120/80 mmHg</strong></div>
+            <div><span>Pulse:</span> <strong id="rxVitalsPulse">72 /min</strong></div>
+            <div><span>Temp:</span> <strong id="rxVitalsTemp">99.0 °F</strong></div>
+            <div><span>SpO2:</span> <strong id="rxVitalsSpo2">98 %</strong></div>
+            <div><span>Weight:</span> <strong id="rxVitalsWeight">68 kg</strong></div>
+          </div>
+
+          <div class="rx-section">
+            <div class="rx-section-title">DIAGNOSIS & CLINICAL NOTES</div>
+            <div class="rx-section-body" id="rxDiagnosisText">Acute Viral Pharyngitis with tension headache.</div>
+          </div>
+
+          <div class="rx-section">
+            <div class="rx-section-title">Rx (MEDICATIONS)</div>
+            <table class="rx-table">
+              <thead>
+                <tr>
+                  <th style="width:30px;">#</th>
+                  <th>Medicine Name & Strength</th>
+                  <th>Dosage / Schedule</th>
+                  <th>Duration</th>
+                  <th>Instructions</th>
+                </tr>
+              </thead>
+              <tbody id="rxPrintMedBody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="rx-section">
+            <div class="rx-section-title">DIETARY & GENERAL ADVICE</div>
+            <ul style="padding-left:20px; font-size:12.5px; color:#334155; line-height:1.6;">
+              <li>Drink plenty of warm fluids (3-4 litres daily).</li>
+              <li>Take complete vocal rest and avoid chilled beverages.</li>
+              <li>Review in OPD after 3 days if fever persists.</li>
+            </ul>
+          </div>
+
+          <footer class="rx-footer">
+            <div class="qr-box">
+              <span>[QR: VERIFIED RX]</span>
+            </div>
+
+            <div style="display:flex; flex-direction:column; align-items:flex-end;">
+              <div id="rxApprovalStamp" class="sign-stamp approved">APPROVED BY DOCTOR</div>
+              <div style="width:140px; height:1px; background:#475569; margin:10px 0 4px;"></div>
+              <strong style="font-size:12px; color:#0f172a;" id="rxSignDocName">Dr. Ramesh Sharma, MD</strong>
+              <span style="font-size:10px; color:#64748b;">Verified Digital Signature</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 3. ADD NEW PATIENT MODAL DIALOG (CRITICAL FIX FOR USER REQUIREMENT) -->
+  <dialog id="modalAddPatient" class="vrx-modal no-print">
+    <div class="modal-body">
+      <div class="modal-head">
+        <h3>Register New Patient</h3>
+        <button id="btnClosePatientModal" type="button" class="btn btn-ghost btn-xs" style="font-size:18px;">&times;</button>
+      </div>
+
+      <form id="formAddPatient" class="form-group-stack">
+        <div class="form-item">
+          <label for="newPtName">Full Name *</label>
+          <input type="text" id="newPtName" class="form-input" placeholder="e.g. Anjali Verma" required />
+        </div>
+
+        <div style="display:flex; gap:10px;">
+          <div class="form-item" style="flex:1;">
+            <label for="newPtAge">Age *</label>
+            <input type="number" id="newPtAge" class="form-input" placeholder="28" required />
+          </div>
+          <div class="form-item" style="flex:1;">
+            <label for="newPtGender">Gender *</label>
+            <select id="newPtGender" class="form-input">
+              <option value="Male">Male</option>
+              <option value="Female" selected>Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:10px;">
+          <div class="form-item" style="flex:1.2;">
+            <label for="newPtPhone">Phone Number *</label>
+            <input type="tel" id="newPtPhone" class="form-input" placeholder="+91 98111 22334" required />
+          </div>
+          <div class="form-item" style="flex:1;">
+            <label for="newPtOp">OP ID</label>
+            <input type="text" id="newPtOp" class="form-input" value="VRX-106" />
+          </div>
+        </div>
+
+        <div class="form-item">
+          <label for="newPtComplaint">Initial Chief Complaint</label>
+          <input type="text" id="newPtComplaint" class="form-input" placeholder="e.g. Migraine headache and nausea" />
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button id="btnCancelAddPatient" type="button" class="btn btn-secondary">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save & Start Consultation</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- 4. DOCTOR CLINIC SETTINGS MODAL DIALOG -->
+  <dialog id="modalDocSettings" class="vrx-modal no-print">
+    <div class="modal-body">
+      <div class="modal-head">
+        <h3>Doctor & Clinic Settings</h3>
+        <button id="btnCloseDocSettings" type="button" class="btn btn-ghost btn-xs" style="font-size:18px;">&times;</button>
+      </div>
+
+      <form id="formDocSettings" class="form-group-stack">
+        <div class="form-item">
+          <label for="setDocName">Doctor Full Name</label>
+          <input type="text" id="setDocName" class="form-input" value="Dr. Ramesh Sharma" />
+        </div>
+        <div class="form-item">
+          <label for="setDocQual">Qualifications</label>
+          <input type="text" id="setDocQual" class="form-input" value="MBBS, MD (General Medicine)" />
+        </div>
+        <div class="form-item">
+          <label for="setDocReg">Medical Council Reg. No.</label>
+          <input type="text" id="setDocReg" class="form-input" value="DMC-48921/2012" />
+        </div>
+        <div class="form-item">
+          <label for="setClinicName">Clinic / Hospital Name</label>
+          <input type="text" id="setClinicName" class="form-input" value="Bharat Care Multispeciality Clinic" />
+        </div>
+        <div class="form-item">
+          <label for="setClinicAddr">Clinic Address</label>
+          <textarea id="setClinicAddr" class="form-input" rows="2">Plot 42, Metro Pillar 128, Main Ring Road, Lajpat Nagar, New Delhi - 110024</textarea>
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="voicerx.js?v=3"></script>
+</body>
+</html>
